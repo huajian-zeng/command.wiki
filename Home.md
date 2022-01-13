@@ -1,4 +1,5 @@
 Welcome to the Jianjian-18.github.io wiki!
 
 ### Note of Dive into Deep Learning
+- [Data manipulation] (https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.1-Data-Manipulation)
 
