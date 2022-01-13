@@ -1,7 +1,9 @@
 总结自以下链接
-- (https://zhuanlan.zhihu.com/p/28084904)
+- [马尔科夫决策过程](https://zhuanlan.zhihu.com/p/28084904)
 - [从马尔可夫决策过程到深度强化学习](https://zhuanlan.zhihu.com/p/357750038)
 - [CSDN - 深度学习和强化学习介绍](https://blog.csdn.net/kwame211/article/details/78720004?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0.pc_relevant_paycolumn_v2&spm=1001.2101.3001.4242.1&utm_relevant_index=3)
+Student's Markov Chain 是一个很好的举例
+
 ### 基本名词
 - 状态 State S
 - 行为 Action A
