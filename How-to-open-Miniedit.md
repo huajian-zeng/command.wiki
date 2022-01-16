@@ -1,1 +1,1 @@
-123
+sudo -E python miniedit.py
