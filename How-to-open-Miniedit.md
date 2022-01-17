@@ -20,3 +20,5 @@ $ cd mininet/mininet/examples
 $ sudo -E python miniedit.py
 ```
 open mininet interface
+
+改用vcxsrv代替Xming
