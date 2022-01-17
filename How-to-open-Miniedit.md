@@ -1,24 +1,34 @@
 we use mininet offical mirror to work
 
+1. set a newnetwork card of VM as ***host-only***
+2. install ***Xshell*** and ***VcXsrv*** for windows
+3. open VcXsrv
+4. open mininet
 
-1. set 2.net card of VM,connection ***NAT***
-2. do this to fix wireshark error
-https://superuser.com/questions/1189139/wireshark-failed-to-get-the-current-screen-resources
+username:mininet
+password:mininet
 
-test if wireshark ok now
+5. open Xshell
+create a new session -> choose SSH - tunnel -enable X DISPLAY -> connection - host: IP of mininet
 
-then set net card to ***host-only***
-3.install ***Xming*** and ***Putty*** for windows
+6. wireshark and miniedit
+- wireshark: `$ wireshark`,then you can see wireshark GUI in VcXsrv
 
-VcXsrv
+***tipps***    
 
-4.open VM, Xming, Putty  
-in Putty, choose SSH - X11 - Enable X11 forwarding, choose Session - input IP address of mininet
+we can also open wireshark in virtual host of mininet to monitor the network flow
+
+- miniedit: 
 ```
-$ xterm
 $ cd mininet/mininet/examples
 $ sudo -E python miniedit.py
 ```
 open mininet interface
+about miniedit please google  
 
-改用vcxsrv代替Xming
+***tipps***  
+
+in Edit - preferences,please choose Start CLI and only choose OpenFlow 1.0, otherwise you cannot ping host(do not choose OpenFlow 1.3 currently)
+
+right click contoller, choose Controller Type - Remote Controller and IP Address is the Opendaylight host
+
