@@ -4,4 +4,5 @@ mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -Darchetyp
 
 [work guidance(official guidance is catastrophic!)](https://www.telematika.org/post/developing-odl-apps-getting-started/)
 
-[PPT Vision](https://telematika.org/remark/odl/#27)
+[Powerpoint vision](https://telematika.org/remark/odl/#27)
+
