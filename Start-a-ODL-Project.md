@@ -6,3 +6,5 @@ mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -Darchetyp
 
 [Powerpoint vision](https://telematika.org/remark/odl/#27)
 
+This is a example for project.
+to implement code in IDE for example IDEA, we can use ssh to connect remote host
