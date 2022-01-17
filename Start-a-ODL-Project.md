@@ -1,3 +1,5 @@
+# Start Up
+
 ```
 mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -DarchetypeArtifactId=opendaylight-startup-archetype -DarchetypeRepository=https://nexus.opendaylight.org/content/repositories/opendaylight.release/ -DarchetypeCatalog=remote -DarchetypeVersion=1.3.4-Carbon
 ```
@@ -9,3 +11,111 @@ mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -Darchetyp
 This is a example for project.
 
 to implement code in IDE for example IDEA, we can use ssh to connect remote host
+
+
+***
+
+# Integrate modules onto ODL
+
+- add this sentences into this file on your distribution:
+
+`distribution-karaf-0.6.4-Carbon/etc/org.ops4j.pax.url.mvn.cfg`
+
+```
+org.ops4j.pax.url.mvn.defaultRepositories= 
+file:${karaf.home}/${karaf.default.repository}@id=system.repository@snapshots, 
+file:${karaf.data}/kar@id=kar.repository@multi@snapshots
+```
+
+- open your modul, in `hallo/features/target`(hallo is name of modul) copy the `.kar` file e.g. `hallo-features-0.1.0-SNAPSHOT.kar`, paste to `distribution-karaf-0.6.4-Carbon/deploy`
+
+- now you can see the modul if you open DLUX and check it out in Yang UI/Yangman
+
+
+***
+
+# Implementation and Explanation
+
+
+## tree and files
+
+this is basic framework of an application
+
+```
+|-- api
+|   |-- pom.xml
+|   |-- src
+|       |-- main
+|           |-- yang
+|               |-- hallo.yang
+|-- artifacts
+|   |-- pom.xml
+|-- cli
+|   |-- pom.xml
+|   |-- src
+|       |-- main
+|           |-- java
+|           |   |-- org
+|           |       |-- opendaylight
+|           |           |-- hallo
+|           |               |-- cli
+|           |                   |-- api
+|           |                       |-- HalloCliCommands.java
+|           |                   |-- commands
+|           |                       |-- HalloCliTestCommand.java
+|           |                   |-- impl
+|           |                       |-- HalloCliCommandsImpl.java
+|           |-- resources
+|               |-- org
+|                   |-- opendaylight
+|                       |-- blueprint
+|                           |-- cli-blueprint.xml
+|-- deploy-site.xml
+|-- features
+|   |-- pom.xml
+|   |-- src
+|       |-- main
+|           |-- features
+|               |-- features.xml
+|-- impl
+|   |-- pom.xml
+|   |-- src
+|       |-- main
+|       |   |-- java
+|       |   |   |-- org
+|       |   |       |-- opendaylight
+|       |   |           |-- hallo
+|       |   |               |-- impl
+|       |   |                   |-- HalloProvider.java
+|       |   |-- resources
+|       |       |-- org
+|       |           |-- opendaylight
+|       |               |-- blueprint
+|       |                   |-- impl-blueprint.xml
+|       |-- test
+|           |-- java
+|-- it
+|   |-- pom.xml
+|   |-- src
+|       |-- test
+|           |-- java
+|               |-- org
+|                   |-- opendaylight
+|                       |-- hallo
+|                           |-- it
+|                               |-- HalloIT.java
+|-- karaf
+|   |-- pom.xml
+|-- pom.xml
+|-- src
+    |-- main
+    |   |-- resources
+    |       |-- stylesheet.css
+    |-- site
+        |-- site.xml
+51 directories, 20 files
+```
+The explanation of each folder as follow.
+
+## api
+
