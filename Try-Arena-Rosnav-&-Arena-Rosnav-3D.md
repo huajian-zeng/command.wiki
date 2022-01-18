@@ -7,6 +7,12 @@
 
 
 ***
+# Arena-Rosnav 3D (DRL)
+
+- if I use linux mint, `sudo apt upodate` failed
+[Possible solution](https://codenie.github.io/post/linux-mint-20-an-zhuang-ros-jiao-cheng/)
+***
+
 # Related Article
 
 - [Towards Deployment of Deep-Reinforcement-Learning-Based Obstacle Avoidance into Conventional Autonomous Navigation Systems](https://arxiv.org/abs/2104.03616)
@@ -23,3 +29,4 @@ About A*
 
 About local search
 ![2.png](https://s2.loli.net/2022/01/19/q5Z4m8Y9tTe7EaV.png)
+
