@@ -9,8 +9,11 @@
 ***
 # Arena-Rosnav 3D (DRL)
 
-- if I use linux mint, `sudo apt upodate` failed
-[Possible solution](https://codenie.github.io/post/linux-mint-20-an-zhuang-ros-jiao-cheng/)
+- if I use linux mint, `sudo apt upodate` failed  
+[Possible solution](https://codenie.github.io/post/linux-mint-20-an-zhuang-ros-jiao-cheng/)  
+- The Agent Training of 2D & 3D are identical.  
+- 
+
 ***
 
 # Related Article
