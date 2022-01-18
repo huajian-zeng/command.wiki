@@ -10,3 +10,16 @@
 # Related Article
 
 - [Towards Deployment of Deep-Reinforcement-Learning-Based Obstacle Avoidance into Conventional Autonomous Navigation Systems](https://arxiv.org/abs/2104.03616)
+
+1. 使用 A* 作为全局规划器, DRL作为局部规划器
+
+2. Deep-Reinforcement-Learning-based Local Navigation
+- 定义了一个 partially observable Markov decision problem (POMDP)
+- 定义了一个 Reward System
+- 定义了 Neural Network Architecture and Agent Design ，输入是机器人的扫描
+
+About A*
+![1.png](https://s2.loli.net/2022/01/19/cxOykmnNEaVj9sZ.png)
+
+About local search
+![2.png](https://s2.loli.net/2022/01/19/q5Z4m8Y9tTe7EaV.png)
