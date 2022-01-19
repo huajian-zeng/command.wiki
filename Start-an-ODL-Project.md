@@ -127,7 +127,9 @@ this is basic framework of an application
 51 directories, 20 files
 ```
 
-## files
+## files  
+normally, our steps always like this:  
+YANG - blueprint - impl - rest
 
 ### controller/api/src/main/yang/controller.yang
 ***define your idea**
@@ -187,4 +189,11 @@ A kind of data node, used to define attribute values
 
 - type  
 Specify the data type of the leaf: uint8, uint16, string, bits, binary, boolean...
+
+### controller/impl/src/main/resources/org/opendaylight/blueprint/impl-blueprint.xml  
+functionality of blueprint:  
+rgistration of the service, and linkage to the Provider. Subsequent to referencing the service and injecting it to the Provider
+
+### controller/impl/src/main/java/org/opendaylight/zsm/impl/ControllerProvider.java  
+The entrance to the project, linked with the blueprint. Functions and data to be added later for initialization
 
