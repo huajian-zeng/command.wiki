@@ -130,7 +130,7 @@ this is basic framework of an application
 ## files
 
 ### controller/api/src/main/yang/controller.yang
-*** define your idea***
+***define your idea**
 
 basic file:
 ```
@@ -178,6 +178,9 @@ Version Information
 
 - rpc  
 Remote procedure call. It may contain input and output subnodes, which are the input and output data structures required by this rpc, respectively  
+
+- grouping  
+A temporary trunk for leaf node 
 
 - leaf  
 A kind of data node, used to define attribute values
