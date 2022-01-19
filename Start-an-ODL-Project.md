@@ -126,7 +126,6 @@ this is basic framework of an application
 
 51 directories, 20 files
 ```
-The explanation of each folder as follow.
 
 ## api
 
