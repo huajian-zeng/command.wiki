@@ -127,5 +127,61 @@ this is basic framework of an application
 51 directories, 20 files
 ```
 
-## api
+## files
+
+### controller/api/src/main/yang/controller.yang
+*** define your idea***
+
+basic file:
+```
+module controller {
+
+    yang-version 1;
+
+    namespace "urn:opendaylight:params:xml:ns:yang:controller";
+
+    prefix "controller";
+
+
+
+    revision "2015-01-05" {
+
+        description "Initial revision of controller model";
+
+    }
+
+}
+```
+- module  
+Distinguish the YANG files of different modules  
+
+- namespace & prefix  
+Each module has a separate namespace to avoid naming conflicts, as well as an abbreviation prefix  
+
+- import  
+By importing an external module, you can use the data structure or data type defined in the imported module in this module. The import will give the external module a prefix, and the reference to the content of the imported module will start with prefix  
+*** if you import something, you must add dependancy in `prm.xml` of api directory.***
+A example:
+```
+        <groupId>org.opendaylight.mdsal.model</groupId>
+ 
+        <artifactId>ietf-inet-types-2013-07-15</artifactId>
+ 
+        <version>1.2.2-Carbon</version>
+```
+
+- description  
+Describes the function of the YANG file or the function of each node  
+
+- revision  
+Version Information  
+
+- rpc  
+Remote procedure call. It may contain input and output subnodes, which are the input and output data structures required by this rpc, respectively  
+
+- leaf  
+A kind of data node, used to define attribute values
+
+- type  
+Specify the data type of the leaf: uint8, uint16, string, bits, binary, boolean...
 
