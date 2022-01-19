@@ -37,7 +37,7 @@ file:${karaf.home}/${karaf.default.repository}@id=system.repository@snapshots,
 file:${karaf.data}/kar@id=kar.repository@multi@snapshots
 ```
 
-- open your modul, in `hallo/features/target`(hallo is name of modul) copy the `.kar` file e.g. `hallo-features-0.1.0-SNAPSHOT.kar`, paste to `distribution-karaf-0.6.4-Carbon/deploy`
+- open your modul, in `controller/features/target`(hallo is name of modul) copy the `.kar` file e.g. `controller-features-0.1.0-SNAPSHOT.kar`, paste to `distribution-karaf-0.6.4-Carbon/deploy`
 
 - now you can see the modul if you open DLUX and check it out in Yang UI/Yangman
 
