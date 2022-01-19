@@ -8,4 +8,4 @@ Welcome to the Jianjian-18.github.io wiki!
 
 # SDN
 - [Mininet](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/How-to-open-Miniedit)
-- [Application in ODL](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Start-a-ODL-Project)
+- [Start a ODL Project](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Start-a-ODL-Project)
