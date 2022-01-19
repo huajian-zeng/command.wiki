@@ -10,6 +10,16 @@ mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -Darchetyp
 
 This is a example for project.
 
+```
+Define value for property 'copyright': aot.zsm
+Define value for property 'groupId': org.opendaylight.zsm
+Define value for property 'artifactId': controller ## depend on your module(lower case）
+[INFO] Using property: version = 0.1.0-SNAPSHOT
+Define value for property 'package' org.opendaylight.zsm: : 
+Define value for property 'classPrefix' Controller: : 
+```
+
+
 to implement code in IDE for example IDEA, we can use ssh to connect remote host
 
 
@@ -42,77 +52,78 @@ file:${karaf.data}/kar@id=kar.repository@multi@snapshots
 this is basic framework of an application
 
 ```
-|-- api
-|   |-- pom.xml
-|   |-- src
-|       |-- main
-|           |-- yang
-|               |-- hallo.yang
-|-- artifacts
-|   |-- pom.xml
-|-- cli
-|   |-- pom.xml
-|   |-- src
-|       |-- main
-|           |-- java
-|           |   |-- org
-|           |       |-- opendaylight
-|           |           |-- hallo
-|           |               |-- cli
-|           |                   |-- api
-|           |                       |-- HalloCliCommands.java
-|           |                   |-- commands
-|           |                       |-- HalloCliTestCommand.java
-|           |                   |-- impl
-|           |                       |-- HalloCliCommandsImpl.java
-|           |-- resources
-|               |-- org
-|                   |-- opendaylight
-|                       |-- blueprint
-|                           |-- cli-blueprint.xml
-|-- deploy-site.xml
-|-- features
-|   |-- pom.xml
-|   |-- src
-|       |-- main
-|           |-- features
-|               |-- features.xml
-|-- impl
-|   |-- pom.xml
-|   |-- src
-|       |-- main
-|       |   |-- java
-|       |   |   |-- org
-|       |   |       |-- opendaylight
-|       |   |           |-- hallo
-|       |   |               |-- impl
-|       |   |                   |-- HalloProvider.java
-|       |   |-- resources
-|       |       |-- org
-|       |           |-- opendaylight
-|       |               |-- blueprint
-|       |                   |-- impl-blueprint.xml
-|       |-- test
-|           |-- java
-|-- it
-|   |-- pom.xml
-|   |-- src
-|       |-- test
-|           |-- java
-|               |-- org
-|                   |-- opendaylight
-|                       |-- hallo
-|                           |-- it
-|                               |-- HalloIT.java
-|-- karaf
-|   |-- pom.xml
-|-- pom.xml
-|-- src
-    |-- main
-    |   |-- resources
-    |       |-- stylesheet.css
-    |-- site
-        |-- site.xml
+├── api
+│   ├── pom.xml
+│   └── src
+│       └── main
+│           └── yang
+│               └── controller.yang
+├── artifacts
+│   └── pom.xml
+├── cli
+│   ├── pom.xml
+│   └── src
+│       └── main
+│           ├── java
+│           │   └── org
+│           │       └── opendaylight
+│           │           └── zsm
+│           │               └── cli
+│           │                   ├── api
+│           │                   │   └── ControllerCliCommands.java
+│           │                   ├── commands
+│           │                   │   └── ControllerCliTestCommand.java
+│           │                   └── impl
+│           │                       └── ControllerCliCommandsImpl.java
+│           └── resources
+│               └── org
+│                   └── opendaylight
+│                       └── blueprint
+│                           └── cli-blueprint.xml
+├── deploy-site.xml
+├── features
+│   ├── pom.xml
+│   └── src
+│       └── main
+│           └── features
+│               └── features.xml
+├── impl
+│   ├── pom.xml
+│   └── src
+│       ├── main
+│       │   ├── java
+│       │   │   └── org
+│       │   │       └── opendaylight
+│       │   │           └── zsm
+│       │   │               └── impl
+│       │   │                   └── ControllerProvider.java
+│       │   └── resources
+│       │       └── org
+│       │           └── opendaylight
+│       │               └── blueprint
+│       │                   └── impl-blueprint.xml
+│       └── test
+│           └── java
+├── it
+│   ├── pom.xml
+│   └── src
+│       └── test
+│           └── java
+│               └── org
+│                   └── opendaylight
+│                       └── zsm
+│                           └── it
+│                               └── ControllerIT.java
+├── karaf
+│   └── pom.xml
+├── pom.xml
+└── src
+    ├── main
+    │   └── resources
+    │       └── stylesheet.css
+    └── site
+        └── site.xml
+
 51 directories, 20 files
 ```
 The explanation of each folder as follow.
