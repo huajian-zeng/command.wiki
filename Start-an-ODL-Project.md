@@ -211,11 +211,15 @@ $ apt-cache policy maven
 $ sudo apt install maven
 $ mvn -v
 ```
-- Compile in the project file 
-`controller $ mvn clean install -DskipTests`  
+- Compile in the project file  
+
+`$ cd controller && mvn clean install -DskipTests`  
+![compile.png](https://s2.loli.net/2022/01/21/ebwa7hy2cdX1KoD.png)
 
 - run karaf  
 `karaf/target/assembly/bin/karaf`  
+![karaf.png](https://s2.loli.net/2022/01/21/zoqITrjxYPfWtAK.png)
+
 
 - open ODL - DLUX in your browser  
 Url: http://localhost:8181/index.html#/yangman/index  
@@ -231,6 +235,7 @@ there are three choices:
   2. config: operational information that comes from the system.
   3. operations: yang-defined RPCs
 
+![operations.png](https://s2.loli.net/2022/01/21/dO5qV81LYrPh6s9.png)
 then choose operations and try REST API.
 
 
