@@ -190,7 +190,7 @@ A kind of data node, used to define attribute values
 - type  
 Specify the data type of the leaf: uint8, uint16, string, bits, binary, boolean...
 
-more about YANG see [RFC7950](https://datatracker.ietf.org/doc/html/rfc7950),[Chinese vision](https://tonydeng.github.io/rfc7950-zh/)
+more about YANG see [RFC7950](https://datatracker.ietf.org/doc/html/rfc7950), [Chinese vision](https://tonydeng.github.io/rfc7950-zh/)
 
 
 ### controller/impl/src/main/resources/org/opendaylight/blueprint/impl-blueprint.xml  
