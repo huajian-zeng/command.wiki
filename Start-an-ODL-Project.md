@@ -162,7 +162,7 @@ Each module has a separate namespace to avoid naming conflicts, as well as an ab
 
 - import  
 By importing an external module, you can use the data structure or data type defined in the imported module in this module. The import will give the external module a prefix, and the reference to the content of the imported module will start with prefix  
-*** if you import something, you must add dependancy in `prm.xml` of api directory.***
+*if you import something, you must add dependancy in `prm.xml` of api directory.
 A example:
 ```
         <groupId>org.opendaylight.mdsal.model</groupId>
