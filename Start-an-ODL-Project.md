@@ -131,8 +131,8 @@ this is basic framework of an application
 normally, our steps always like this:  
 YANG - blueprint - impl - rest
 
-### controller/api/src/main/yang/controller.yang
-***define your idea**
+### controller/api/src/main/yang/controller.yang  
+**Please use `cd api && mvn clean install -DskipTests` to update the java classes which come from YANG-Tools.  
 
 basic file:
 ```
@@ -189,6 +189,9 @@ A kind of data node, used to define attribute values
 
 - type  
 Specify the data type of the leaf: uint8, uint16, string, bits, binary, boolean...
+
+more about YANG see [RFC7950](https://datatracker.ietf.org/doc/html/rfc7950),[Chinese vision](https://tonydeng.github.io/rfc7950-zh/)
+
 
 ### controller/impl/src/main/resources/org/opendaylight/blueprint/impl-blueprint.xml  
 functionality of blueprint:  
