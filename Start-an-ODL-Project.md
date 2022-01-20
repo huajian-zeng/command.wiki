@@ -132,7 +132,7 @@ normally, our steps always like this:
 YANG - blueprint - impl - rest
 
 ### controller/api/src/main/yang/controller.yang  
-**Please use `cd api && mvn clean install -DskipTests` to update the java classes which come from YANG-Tools.  
+Please use `cd api && mvn clean install -DskipTests` to update the java classes which come from YANG-Tools. 
 
 basic file:
 ```
