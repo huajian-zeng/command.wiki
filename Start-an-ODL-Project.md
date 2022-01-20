@@ -200,3 +200,37 @@ rgistration of the service, and linkage to the Provider. Subsequent to referenci
 ### controller/impl/src/main/java/org/opendaylight/zsm/impl/ControllerProvider.java  
 The entrance to the project, linked with the blueprint. Functions and data to be added later for initialization
 
+### controller/impl/src/main/java/org/opendaylight/zsm/impl/ControllerImpl.java  
+self implement the service.
+***
+# (20.01.2022) Update: Adding and accessing sliced data  
+
+- Make sure your have implemented maven
+```
+$ apt-cache policy maven
+$ sudo apt install maven
+$ mvn -v
+```
+- Compile in the project file (even if it's already compiled)  
+`controller $ mvn clean install -DskipTests`  
+
+- run karaf  
+`karaf/target/assembly/bin/karaf`  
+
+- open ODL - DLUX in your browser  
+Url: http://localhost:8181/index.html#/yangman/index  
+username: admin  
+password: admin  
+
+- find service in modul  
+
+name: controller rev.2015-01-05
+
+there are three choices:
+  1. operational: filled with the configuration information that users push through REST API.
+  2. config: operational information that comes from the system.
+  3. operations: yang-defined RPCs
+
+then choose operations and try REST API.
+
+
