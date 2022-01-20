@@ -211,7 +211,7 @@ $ apt-cache policy maven
 $ sudo apt install maven
 $ mvn -v
 ```
-- Compile in the project file (even if it's already compiled)  
+- Compile in the project file 
 `controller $ mvn clean install -DskipTests`  
 
 - run karaf  
