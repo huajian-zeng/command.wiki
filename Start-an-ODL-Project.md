@@ -199,6 +199,30 @@ more about YANG see [RFC7950](https://datatracker.ietf.org/doc/html/rfc7950), [C
 functionality of blueprint:  
 rgistration of the service, and linkage to the Provider. Subsequent to referencing the service and injecting it to the Provider
 
+- Register RPC implementation 首先要注册RPC
+
+```
+  <bean id="devicemanagementImpl"
+    class="com.ctg.netcontrol.impl.DevicemanagementImpl">
+    <argument ref="commanders" />
+    <argument ref="mountPointService" />
+    <argument ref="dataBroker" />
+  </bean>
+<odl:rpc-implementation ref="devicemanagementImpl" />
+```
+
+- Get the rpc services of other modules  包括调用自身的RPC
+
+```
+<odl:rpc-serviceid="salFlowService"interface="org.opendaylight.yang.gen.v1.urn.opendaylight.flow.service.rev130819.SalFlowService"/>
+```
+
+- if we use services from another modul, muss in `prm.xml` of impl folder add dependancy
+```
+
+```
+
+
 ### controller/impl/src/main/java/org/opendaylight/zsm/impl/ControllerProvider.java  
 The entrance to the project, linked with the blueprint. Functions and data to be added later for initialization
 
@@ -262,4 +286,19 @@ there are three choices:
 ![operations.png](https://s2.loli.net/2022/01/21/dO5qV81LYrPh6s9.png)
 then choose operations and try REST API.
 
+(21.01.2022) Update requirement:
 
+we should implement three module and their features:
+
+- controller: manage slice-info(attribute)
+  1. datastore: store slice-info  
+  1. RPC: add & get slice-info  
+  2. notification: publish slice-info if changed(add, update, delete)  
+
+- vlan: configurate devices and create vlan  
+  1. listener: listen slice's change, then configurate devices and create vlan
+  2. notification: publish vlan-info if changed(add, update, delete)
+
+- monitor: monitor changes of vlan's attribute and store 
+  1. listener: linsten vlan's change and add & update network data
+  2. RPC: get network-data
