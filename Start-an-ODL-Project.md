@@ -1,12 +1,14 @@
-# Start Up
+# Start Up to build your Modul
 
 ```
 mvn archetype:generate -DarchetypeGroupId=org.opendaylight.controller -DarchetypeArtifactId=opendaylight-startup-archetype -DarchetypeRepository=https://nexus.opendaylight.org/content/repositories/opendaylight.release/ -DarchetypeCatalog=remote -DarchetypeVersion=1.3.4-Carbon
 ```
 
-[work guidance(official guidance is catastrophic!)](https://www.telematika.org/post/developing-odl-apps-getting-started/)
+[Working guidance(official guidance is catastrophic!)](https://www.telematika.org/post/developing-odl-apps-getting-started/)  
 
-[Powerpoint vision](https://telematika.org/remark/odl/#27)
+[Powerpoint vision](https://telematika.org/remark/odl/#27)  
+
+[Offical guidance about toaster(Understanding how functions are written](https://wiki-archive.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step)  
 
 This is a example for project.
 
@@ -25,7 +27,7 @@ to implement code in IDE for example IDEA, we can use ssh to connect remote host
 
 ***
 
-# Integrate modules onto ODL
+# Integrate modules onto ODL (only for final demostration)
 
 - add this sentences into this file on your distribution:
 
@@ -203,14 +205,36 @@ The entrance to the project, linked with the blueprint. Functions and data to be
 ### controller/impl/src/main/java/org/opendaylight/zsm/impl/ControllerImpl.java  
 self implement the service.
 ***
-# (20.01.2022) Update: Adding and accessing sliced data  
+# Start up to try our features
 
-- Make sure your have implemented maven
+(20.01.2022) Update: Adding and accessing sliced data  
+
+- Prerequisites:
+ 1. linux-base system (recommend: ubuntu 20.04)
+ 2. install maven
 ```
 $ apt-cache policy maven
 $ sudo apt install maven
 $ mvn -v
+
+# turn to your root 
+
+$ cd ~ && mkdir .m2
+$ wget -q -O https://raw.githubusercontent.com/opendaylight/odlparent/stable/boron/settings.xml > ~/.m2/settings.xml
 ```
+
+ 3. install jdk and set java environment
+```
+$ sudo apt-get install openjdk-8-jdk
+$ sudo gedit /etc/environment
+
+# add this in bottom
+
+JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"
+```
+reboot your system
+
+
 - Compile in the project file  
 
 `$ cd controller && mvn clean install -DskipTests`  
