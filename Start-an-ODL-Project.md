@@ -302,3 +302,5 @@ we should implement three module and their features:
 - monitor: monitor changes of vlan's attribute and store 
   1. listener: linsten vlan's change and add & update network data
   2. RPC: get network-data
+  update: ignore,directly use websocker read
+ (https://docs.opendaylight.org/projects/controller/en/latest/dev-guide.html#opendaylight-controller-md-sal-restconf) websocket
