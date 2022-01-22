@@ -199,7 +199,7 @@ more about YANG see [RFC7950](https://datatracker.ietf.org/doc/html/rfc7950), [C
 functionality of blueprint:  
 rgistration of the service, and linkage to the Provider. Subsequent to referencing the service and injecting it to the Provider
 
-- Register RPC implementation 首先要注册RPC
+- Instantiate and register RPC implementation 首先要实例化并注册RPC
 
 ```
   <bean id="devicemanagementImpl"
@@ -208,7 +208,8 @@ rgistration of the service, and linkage to the Provider. Subsequent to referenci
     <argument ref="mountPointService" />
     <argument ref="dataBroker" />
   </bean>
-<odl:rpc-implementation ref="devicemanagementImpl" />
+
+ <odl:rpc-implementation ref="devicemanagementImpl" />
 ```
 
 - Get the rpc services of other modules  包括调用自身的RPC
