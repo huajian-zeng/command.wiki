@@ -1,3 +1,11 @@
+# 检查 flow in mininet
+
+`sh ovs-ofctl dump-flows s1 -O Openflow10`
+
+
+
+***
+
 # Start Up to build your Modul
 
 ```
