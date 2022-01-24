@@ -1,3 +1,20 @@
+# Process of add a module  
+1. add yang in api, use `mvn clean install -DskipTests` to compile  
+2. add necessary dependency in `impl/pom.xml`
+3. add service in `impl-blueprint.xml`
+  - firstly add interface of service:
+  `<odl:rpc-service id="salFlowService" interface="org.opendaylight.yang.gen.v1.urn.opendaylight.flow.service.rev130819.SalFlowService"/>`
+  - secondly register class:
+  `<odl:rpc-implementation ref="controllerImpl"/>`
+  - thirdly add bean:
+  `<bean id="ControllerImpl" class="org.opendaylight.zsm.impl.ControllerImpl"/>`
+4. finish impl-files
+5. change `feature/pom.xml`,add dependency
+6. change `feature.xml` if necessary
+
+
+
+***
 # 检查 flow in mininet
 
 `sh ovs-ofctl dump-flows s1 -O Openflow10`
