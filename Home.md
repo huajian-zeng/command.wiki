@@ -4,8 +4,18 @@ Welcome to the Jianjian-18.github.io wiki!
 - [Data Manipulation](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.1-Data-Manipulation)
 - [Data Preprocessing](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.2-Data-Preprocessing)
 - [Linear Algebra](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.3-Linear-Algebra)
+- [Calculus & Automatic Differentiation](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.4,-2.5-Calculus-&-Automatic-Differentiation)
 # Reinforcement learning
-
+- [Reinforcement learning: Basic concepts](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Reinforcement-learning:-Basic-concepts)
 # SDN
 - [Mininet](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/How-to-open-Miniedit)
 - [Start an ODL Project](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Start-an-ODL-Project)
+
+# Arena Rosnav (Bachelor'S Thesis)
+- [Try Arena Rosnav & Arena Rosnav 3D](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Try-Arena-Rosnav-&-Arena-Rosnav-3D)
+
+# Operating System Internship/Betriebssystem Praktikum 
+- [MMU](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/About-MMU)
+# Other Study Resources
+- [Steps of Linear Regression](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Steps-of-Linear-Regression)
+
