@@ -1,5 +1,6 @@
 we use mininet offical mirror to work
 
+https://pipe.ccm.ink/archives/wireshark
 1. set a newnetwork card of VM as ***host-only***
 2. install ***Xshell*** and ***VcXsrv*** for windows
 3. open VcXsrv
