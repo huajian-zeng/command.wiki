@@ -10,6 +10,7 @@ Welcome to the Jianjian-18.github.io wiki!
 # SDN
 - [Mininet](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/How-to-open-Miniedit)
 - [Start an ODL Project](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Start-an-ODL-Project)
+- [Use RESTful API control network](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Use-RESTful-API-control-network)
 
 # Arena Rosnav (Bachelor'S Thesis)
 - [Try Arena Rosnav & Arena Rosnav 3D](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Try-Arena-Rosnav-&-Arena-Rosnav-3D)
