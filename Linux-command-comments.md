@@ -10,11 +10,17 @@
 # echo
 - `echo "string" >> ~/.bashrc`  
 
-  `echo "string"`: 在屏幕上显示字符串  
-  `echo "string" >` : 将字符串添加到指定文件(覆盖原文件)  
-  `echo "string" >>`: 将字符串添加到指定文件
+- `echo "string"`: 在屏幕上显示字符串  
+- `echo "string" >` : 将字符串添加到指定文件(覆盖原文件)/或创建文件(如果不存在)
+- `echo "string" >>`: 将字符串添加到指定文件
 
 # export 
 - `export ROS_PACKAGE_PATH=/home/user/ros/ros-pkg:/another/path`: 定义环境变量, 并用`=`赋值
 # Other
 - `pwd` Print Working Director
+
+# touch 
+- `touch [filename]` 新建文件
+
+# cd
+- `cd -` 显示当前路径
