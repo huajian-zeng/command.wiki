@@ -49,3 +49,9 @@ http://wiki.ros.org/cn/ROS/Tutorials/reading%20msgs%20from%20a%20bag%20file
 # roslaunch+ 
 - 将来使用roslaunch一个`.launch`文件使得在不同的平台上可复用  
   注释: 比较复杂，如需要则参考[这里](http://wiki.ros.org/cn/ROS/Tutorials/Roslaunch%20tips%20for%20larger%20projects)
+
+# rospy
+
+## parameters
+- `rospy.get_param(param_name)`
+- `rospy.get_param(param_name)`
