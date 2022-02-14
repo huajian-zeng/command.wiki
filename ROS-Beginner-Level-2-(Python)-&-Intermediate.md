@@ -53,5 +53,35 @@ http://wiki.ros.org/cn/ROS/Tutorials/reading%20msgs%20from%20a%20bag%20file
 # rospy
 
 ## parameters
-- `rospy.get_param(param_name)`
-- `rospy.get_param(param_name)`
+further details see [here](http://wiki.ros.org/rospy_tutorials/Tutorials/Parameters)
+### `rospy.get_param(param_name)`
+- `rospy.get_param('/global_param_name')` get a global parameter
+- `rospy.get_param('param_name')` get a parameter from our parent namespace
+- `rospy.get_param('~private_param_name')` get a parameter from our private namespace
+- `rospy.get_param('foo', 'default_value')` if the value doesn't exist
+
+### `rospy.set_param(param_name, param_value)`
+```
+rospy.set_param('some_numbers', [1., 2., 3., 4.])
+rospy.set_param('truth', True)
+rospy.set_param('~private_bar', 1+2)
+```
+### `rospy.delete_param(param_name)`
+- `rospy.delete_param('param_name')` delete parameters
+
+### `rospy.has_param(param_name)` 
+```
+if rospy.has_param('to_delete'):
+    rospy.delete_param('to_delete')
+# check parameters
+```
+
+## log
+匹配ros的verbosity level，使用rqt_console查看
+```
+rospy.logdebug(msg, *args)
+rospy.logwarn(msg, *args)
+rospy.loginfo(msg, *args)
+rospy.logerr(msg, *args)
+rospy.logfatal(msg, *args)
+```
