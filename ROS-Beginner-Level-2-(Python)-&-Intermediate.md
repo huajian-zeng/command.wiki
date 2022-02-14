@@ -42,8 +42,9 @@ http://wiki.ros.org/cn/ROS/Tutorials/reading%20msgs%20from%20a%20bag%20file
 ***
 
 # rosdep
-- ` rosdep install [package]`  
+- `rosdep install [package]`  
 注: 在noetic版本中rosdep找不到
+- `rosdep install --from-paths src --ignore-src -r -y` 在catkin workspace 使用这条命令安装所有缺少的dependences
 
 # roslaunch+ 
 - 将来使用roslaunch一个`.launch`文件使得在不同的平台上可复用  
