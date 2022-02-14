@@ -38,3 +38,13 @@ http://wiki.ros.org/cn/ROS/Tutorials/reading%20msgs%20from%20a%20bag%20file
 - use this [ros_readbagfile.py](https://github.com/ElectricRCAircraftGuy/eRCaGuy_dotfiles/blob/master/useful_scripts/ros_readbagfile.py) then `ros_readbagfile <mybagfile.bag> [topic1] [topic2] [topic3] [...]`
 
 # `roswtf` 随时运行错误检查
+
+***
+
+# rosdep
+- ` rosdep install [package]`  
+注: 在noetic版本中rosdep找不到
+
+# roslaunch+ 
+- 将来使用roslaunch一个`.launch`文件使得在不同的平台上可复用  
+  注释: 比较复杂，如需要则参考[这里](http://wiki.ros.org/cn/ROS/Tutorials/Roslaunch%20tips%20for%20larger%20projects)
