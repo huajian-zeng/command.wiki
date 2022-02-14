@@ -2,9 +2,9 @@
 - 总是先 `source /opt/ros/noetic/setup.bash`
 - 一旦类似于`roscd` 找不到package，则使用以下命令:
 ```
-$ cd ~/catkin_ws
-$ source devel/setup.bash
-$ roscd beginner_tutorials
+cd ~/catkin_ws
+source devel/setup.bash
+roscd beginner_tutorials
 ```
 
 # ROS Filesystem
