@@ -48,3 +48,6 @@ vim ~/.bashrc
 export PATH=$HOME/bin:$PATH ## 1. add in bottom; 2. can be changed with any other path
 source ~/.bashrc
 ```
+
+# Vim
+- use `u` to withdraw
