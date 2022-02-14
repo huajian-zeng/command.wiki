@@ -28,6 +28,8 @@ roscd beginner_tutorials
 # Catkin
 ## 创建catkin软件包 
 `catkin_create_pkg <package_name> [depend1] [depend2] [depend3]`
+example:
+`catkin_create_pkg beginner_tutorials std_msgs rospy roscpp`
 ## 构建catkin工作区并使配置生效
 ```
 cd ~/catkin_ws
