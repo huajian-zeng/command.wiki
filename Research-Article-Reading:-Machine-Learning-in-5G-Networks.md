@@ -27,7 +27,8 @@ NWDAF可以根据NF consumer的需求使用任何ML/AI models.
 
 ## The solution approach and technologies used - 解决的方法和技术
 
-- linear regression, long short term memory(LSTM), and recursive neural network (RNN) models  
+ ```linear regression, long short term memory(LSTM), and recursive neural network (RNN) models  ```  
+
 线性回归，长短期记忆，RNN  
 
 这是为了 Network Load Performance Prediction  网络负载性能预测
@@ -35,9 +36,11 @@ NWDAF可以根据NF consumer的需求使用任何ML/AI models.
 - using the anomalies integrated into the 5G data set, we perform classification on the current status of a network cell in order to detect the existing anomalies by using logistic regression and a widely used tree-based ML algorithm, named extreme gradient boosting (XGBoost)  
 利用数据集中的异常进行分类， 使用逻辑回归，基于树的ML算法（XGBoost)检测异常  
 
+```Logistic regression; tree-based gradient boosting technique; XGBoost```
+
 这是为了 Anomaly Detection 异常检测
 
-- 主要是监督学习方法(Supervised ML) - labeled data crucial 
+- 主要是监督学习方法(Supervised ML) - labeled data are crucial 
 
 ## The system model and dataset(s) used for the experiments - 实验中使用的系统模型和数据集
 
