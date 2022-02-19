@@ -8,11 +8,12 @@
 
 - 使用NWDAF 进行 prediction,证明NWDAF在5G网络中的必要性
 
-- 测试的问题：
+```
+- major problems:
 1. Network Load Performance Prediction  网络负载性能预测 -- 使用时间序列分析
 
 2. Anomaly Detection 异常检测  -- 基于状态的基于树的模型进行分类
-
+```
 
 ## Any relevant background concepts to understand the context - 背景概念
 
