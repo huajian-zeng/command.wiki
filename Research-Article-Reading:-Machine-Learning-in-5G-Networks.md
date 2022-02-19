@@ -10,9 +10,9 @@
 
 ```
 - major problems:
-1. Network Load Performance Prediction  网络负载性能预测 -- 使用时间序列分析
+1. Network Load Performance Prediction  网络负载性能预测 -- 使用时间序列分析  -- linear regression, LSTM, and RNN models
 
-2. Anomaly Detection 异常检测  -- 基于状态的基于树的模型进行分类
+2. Anomaly Detection 异常检测  -- 基于状态的基于树的模型进行分类 -- state-of-the-art tree-based gradient boosting technique, XGBoost, and logistic regression models
 ```
 
 ## Any relevant background concepts to understand the context - 背景概念
