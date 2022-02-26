@@ -37,7 +37,7 @@ https://www.runoob.com/linux/linux-comm-chmod.html
 
 # mkdir
 - `mkdir [path/foldername]`
-- `mkdir -p [path/foldername]`: `-p`确保如果没有这个文件夹存在就创建一个
+- `mkdir -p [path/foldername]`: `-p` 可以递归创建子文件夹
 
 # PATH
 - `echo $PATH`: 打印一串路径，代表着如果我运行一个命令，系统会根据PATH查找是否存在可执行文件(文件名作为命令名) 使用
