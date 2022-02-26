@@ -51,3 +51,20 @@ source ~/.bashrc
 
 # Vim
 - use `u` to withdraw
+
+# git
+
+## git branch
+- `git branch`: 列出本地存在的分支，并且在当前分支的前面用"*"标记
+- `git branch branchName`: 创建新分支
+- `git branch -d branchName`: 删除分支，如果未merge，那么会失败; 用`git branch -D dev`强制删除
+- `git branch -r`: 查看远程版本库分支列表
+- `git branch -a`: 查看所有分支列表，包括本地和远程
+- `git branch -m oldName newName`: 重命名分支
+
+
+## git checkout
+- `git checkout branchName`: 切换到目标分支 e.g. `git checkout master`
+- `git checkout -b branchName`: 创建新分支且切换到这个分支，等于`git branch branchName + git checkout branchName`
+- `git checkout fileName`: 放弃单个文件的修改
+- `git checkout .`: 放弃当前目录的修改
