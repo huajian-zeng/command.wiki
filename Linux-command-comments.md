@@ -68,3 +68,6 @@ source ~/.bashrc
 - `git checkout -b branchName`: 创建新分支且切换到这个分支，等于`git branch branchName + git checkout branchName`
 - `git checkout fileName`: 放弃单个文件的修改
 - `git checkout .`: 放弃当前目录的修改
+
+## git clone
+- `git clone --depth=1 address`: 只clone最近一次commit的一个分支
