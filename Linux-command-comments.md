@@ -6,7 +6,10 @@
   
   `~/` 进入当前用户的主目录  
   `.bashrc` 进入bashrc文件 (.为隐藏文件)
-  --> 使得当前shell写入bashrc文件
+  --> 使得当前shell写入bashrc文件  
+
+- 修改bash `vim ~/.bashrc`
+
 # echo
 - `echo "string" >> ~/.bashrc`  
 
