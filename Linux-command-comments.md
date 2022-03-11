@@ -52,9 +52,12 @@ export PATH=$HOME/bin:$PATH ## 1. add in bottom; 2. can be changed with any othe
 source ~/.bashrc
 ```
 
-# Vim
+# vim
 - use `u` to withdraw
 
+# command
+- use `ctrl + D` 显示文件夹路径的详细信息
+- use `ctrl + shift + T` 打开新的子terminal 
 # git
 
 ## git branch
