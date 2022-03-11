@@ -56,8 +56,8 @@ source ~/.bashrc
 - use `u` to withdraw
 
 # command
-- use `ctrl + D` 显示文件夹路径的详细信息
 - use `ctrl + shift + T` 打开新的子terminal 
+
 # git
 
 ## git branch
