@@ -77,3 +77,13 @@ source ~/.bashrc
 
 ## git clone
 - `git clone --depth=1 address`: 只clone最近一次commit的一个分支
+
+# tmux
+- `tmux`: 打开tmux窗口
+- `tmux new -s <session-name>`: 新建会话
+- `tmux detach`: 退出但是后台仍在运行
+- `tmux ls`: 查看已有会话
+- `tmux attach -t <session-name>`: 重新接入已存在的会话
+
+## 使用`ctrl + b` 在会话内进行tmux操作
+- `ctrl + b + d` 等于 `tmux detach`: 分离会话
