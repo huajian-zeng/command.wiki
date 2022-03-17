@@ -1,5 +1,5 @@
 # Prerequisites
-   Standard ROS setup. The link can be found [here](http://wiki.ros.org/noetic/Installation/Ubuntu) (currently we use ros-noetic).
+   Standard ROS setup. The link can be found [here](http://wiki.ros.org/noetic/Installation/Ubuntu) (currently we use ubuntu 20.04 and ros-noetic).
 
 # Building
 1. Create a catkin workspace:
