@@ -66,27 +66,3 @@
     ```
     $ rviz -d launch/rviz_arena_config.rviz
     ```
-
-
-
-
-
-
-
-
-
-
-$ cd ~/ARENA2d_ws/src/arena2D/rl-ros-agents
-$ python scripts/training/train_a3c.py
-
-python scripts/training/train_a3c.py
-
-export PYTHONPATH=/home/huajian/ARENA2d_ws/src/arena2D/rl-ros-agents/rl_ros_agents:${PYTHONPATH}
-
-export PYTHONPATH=/home/huajian/ARENA2d_ws/src/arena2D/rl-ros-agents:${PYTHONPATH} 用这个
-
-export PYTHONPATH=/home/huajian/ARENA2d_ws/src/arena2D:${PYTHONPATH} 
-
-export PYTHONPATH=/home/huajian/ARENA2d_ws/src/arena2D/arena2d_msgs/:${PYTHONPATH} 
-
-问题在与export的到底是什么
