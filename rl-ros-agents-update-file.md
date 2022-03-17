@@ -4,6 +4,7 @@
     ```
     $ conda env create -f environment.yml
     ```
+  (about how to install conda: [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
 
 # Building
 1. Create a catkin workspace:
