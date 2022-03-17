@@ -1,5 +1,9 @@
 # Prerequisites
-   Standard ROS setup. The link can be found [here](http://wiki.ros.org/noetic/Installation/Ubuntu) (currently we use ubuntu 20.04 and ros-noetic).
+   - Standard ROS setup. The link can be found [here](http://wiki.ros.org/noetic/Installation/Ubuntu) (currently we use ubuntu 20.04 and ros-noetic).
+   - Python3 and dependencies. its recommended to use conda to install necessary packages listed in the `envoronment.yml`.  
+    ```
+    $ conda env create -f environment.yml
+    ```
 
 # Building
 1. Create a catkin workspace:
