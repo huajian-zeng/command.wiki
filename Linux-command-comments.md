@@ -1,3 +1,6 @@
+# linux
+- `ctrl + L` 打开地址栏
+
 # source
 - `source filename`  
 
