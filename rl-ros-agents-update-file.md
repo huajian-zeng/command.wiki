@@ -3,8 +3,8 @@
    - Python3 and dependencies. its recommended to use conda to install necessary packages listed in the `envoronment.yml`.  
     ```
     $ conda env create -f environment.yml
-    ```
-  (about how to install conda: [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
+    ```  
+  (about how to install conda: [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html))
 
 # Building
 1. Create a catkin workspace:
