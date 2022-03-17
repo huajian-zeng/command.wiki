@@ -58,6 +58,8 @@
 
 3. open a new termial and visualize robot position & laserscan:
     ```
+    $ cd ~/ARENA2d_ws
+    $ source devel/setup.bash
     $ cd ~/ARENA2d_ws/src/arena2D/rl-ros-agents
     $ python scripts/rviz_visualize_helper.py
     ```
