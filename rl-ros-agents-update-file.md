@@ -1,10 +1,9 @@
 # Prerequisites
    - Standard ROS setup. The link can be found [here](http://wiki.ros.org/noetic/Installation/Ubuntu) (currently we use ubuntu 20.04 and ros-noetic).
-   - Python3 and dependencies. its recommended to use conda to install necessary packages listed in the `envoronment.yml`.  
-    ```
-    $ conda env create -f environment.yml
-    ```  
-  (about how to install conda: [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html))
+   - install conda and necessary dependencies:
+   1. install conda see [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
+   2. `$ sudo apt-get install cmake libsdl2-dev libfreetype-dev`
+   3. `$ conda env create -f environment.yml`
 
 # Building
 1. Create a catkin workspace:
@@ -17,7 +16,7 @@
     Compile the code and add the workspace to the ROS environment with:
     ```
     $ cd ~/ARENA2d_ws/src
-    $ git clone ... # this repository
+    $ git clone https://github.com/ignc-research/arena2D.git # this repository
     $ cd arena2D
     $ git checkout arena-ros 
 
@@ -27,9 +26,23 @@
     Switched to a new branch 'arena-ros'
 
     $ cd ~/ARENA2d_ws
+    $ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+    $ echo "export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages" >> ~/.bashrc # to
+    $ source ~/.bashrc
     $ catkin_make -DUSE_ROS=ON
     $ source devel/setup.bash
     ```
+    You may encounter some compilation problems when using `catkin_make`, e.g.:
+   ```
+   $ /usr/bin/ld: /lib/x86_64-linux-gnu/libapr-1.so.0: undefined reference to `uuid_generate@UUID_1.0'
+   ```
+   to fix that, you can use following commands:
+   ```
+   $ ls ~/anaconda3/lib/libuuid*
+   $ mkdir ~/anaconda3/libuuid
+   $ mv ~/anaconda3/lib/libuuid* ~/anaconda3/libuuid
+   $ catkin_make -DUSE_ROS=ON
+   ```
 
 
 
