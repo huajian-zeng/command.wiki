@@ -3,7 +3,7 @@
    - install conda and necessary dependencies:
    1. install conda see [here](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
    2. `$ sudo apt-get install cmake libsdl2-dev libfreetype-dev`
-   3. `$ conda env create -f environment.yml`
+   3. in this repository `$ conda env create -f environment.yml`
 
 # Building
 1. Create a catkin workspace:
