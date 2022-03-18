@@ -26,9 +26,10 @@
     Switched to a new branch 'arena-ros'
 
     $ cd ~/ARENA2d_ws
-    $ echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
-    $ echo "export PYTHONPATH=$PYTHONPATH:/usr/lib/python3/dist-packages" >> ~/.bashrc # to
-    $ source ~/.bashrc
+    $ pip install empy
+	$ vim vim ~/.bashrc
+	$ export PYTHONPATH=$PYTHONPATH:~/anaconda3/envs/arena2d/lib/python3.6/site-packages # copy this in the bottom, then use wq! to quit
+	$ source ~/.bashrc
     $ catkin_make -DUSE_ROS=ON
     $ source devel/setup.bash
     ```
@@ -44,15 +45,14 @@
    $ catkin_make -DUSE_ROS=ON
    ```
 
-
-
 3. Make sure rl_ros_agents and further dependences is included in the PYTHONPATH.
     ```
     $ vim ~/.bashrc
     $ export PYTHONPATH=~/ARENA2d_ws/src/arena2D/rl-ros-agents:${PYTHONPATH} # copy this in the bottom, then use wq! to quit
     $ source ~/.bashrc
     ```
-    You can check if your pythonpath is correct by using `echo $PYTHONPATH`.
+	You can check if your pythonpath is correct by using `echo $PYTHONPATH`.
+	
 # Training
 
 1. open a terminal and run the simulator:  
@@ -79,6 +79,7 @@
     $ cd ~/ARENA2d_ws
     $ source devel/setup.bash
     $ cd ~/ARENA2d_ws/src/arena2D/rl-ros-agents
+    $ pip install rospkg
     $ python scripts/rviz_visualize_helper.py
     ```
 
