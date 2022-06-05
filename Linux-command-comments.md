@@ -1,3 +1,8 @@
+# 修改sudo不需要密码
+- `sudo visudo` 打开编辑 `/etc/sudoers`
+- 在末尾添加，username为当前用户名 `username     ALL=(ALL) NOPASSWD:ALL`
+- `sudo apt-get update` 测试
+
 # linux
 - `ctrl + L` 打开地址栏
 
