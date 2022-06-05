@@ -1,11 +1,24 @@
-# 修改sudo不需要密码
-- `sudo visudo` 打开编辑 `/etc/sudoers`
-- 在末尾添加，username为当前用户名 `username     ALL=(ALL) NOPASSWD:ALL`
-- `sudo apt-get update` 测试
 
 # linux
 - `ctrl + L` 打开地址栏
 
+## 修改sudo不需要密码
+- `sudo visudo` 打开编辑 `/etc/sudoers`
+- 在末尾添加，username为当前用户名 `username     ALL=(ALL) NOPASSWD:ALL`
+- `sudo apt-get update` 测试
+
+## 设置VM共享文件夹
+- 先在Virtualbox中设置Share文件夹 Share
+- 再在虚拟机中设置挂载
+```
+$ mkdir share_dir // 新建share_dir 文件夹
+$ ls -ld share_dir // 确认成功
+$ sudo mount -t vboxsf [folder A] [folder B] // 将本机的文件夹A 挂载到虚拟机的文件夹B上, 这里A是Share, B是share_dir
+$ echo "It's a test" > share_dir/test.txt // test 
+```
+
+
+![Share2.jpg](https://s2.loli.net/2022/06/05/qEUyVpAB3Zc51sf.jpg)
 # source
 - `source filename`  
 
