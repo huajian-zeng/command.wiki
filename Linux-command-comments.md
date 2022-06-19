@@ -1,15 +1,63 @@
+# Conda 安装
+
+```
+wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh // 下载包
+bash Anaconda3-2021.11-Linux-x86_64.sh // 一路yes
+```
+
+- `source ~/.bashrc` 一次source激活base环境
+- `conda update -n base -c defaults conda` 升级conda
+- `conda create -n your_env_name python=3.9` 创建虚拟环境，指定python等级 e.g. python为3.9
+- `source activate your_env_name ` 激活环境
+- `source deactivate your_env_name` 退出环境
+- `conda remove -n your_env_name(虚拟环境名称) --all` 删除环境
+
+## 环境内操作
+
+```text
+#查看安装了哪些包
+conda list
+ 
+#安装包
+conda install package_name(包名)
+conda install scrapy==1.3 # 安装指定版本的包
+conda install -n 环境名 包名 # 在conda指定的某个环境中安装包
+ 
+#查看当前存在哪些虚拟环境
+conda env list 
+#或 
+conda info -e
+#或
+conda info --envs
+ 
+#检查更新当前conda
+conda update conda
+ 
+#更新anaconda
+conda update anaconda
+ 
+#更新所有库
+conda update --all
+ 
+#更新python
+conda update python
+```
 
 # linux
+
 - `ctrl + L` 打开地址栏
 
 ## 修改sudo不需要密码
+
 - `sudo visudo` 打开编辑 `/etc/sudoers`
 - 在末尾添加，username为当前用户名 `username     ALL=(ALL) NOPASSWD:ALL`
 - `sudo apt-get update` 测试
 
 ## 设置VM共享文件夹
+
 - 先在Virtualbox中设置Share文件夹 Share
 - 再在虚拟机中设置挂载
+
 ```
 $ mkdir share_dir // 新建share_dir 文件夹
 $ ls -ld share_dir // 确认成功
@@ -19,12 +67,15 @@ $ echo "It's a test" > share_dir/test.txt // test
 
 
 ![Share2.jpg](https://s2.loli.net/2022/06/05/qEUyVpAB3Zc51sf.jpg)
+
 # source
+
 - `source filename`  
 
   使当前shell读入路径为filepath的shell文件并依次执行文件中的所有语句，通常用于重新执行刚修改的初始化文件
+
 - `source ~/.bashrc`  
-  
+
   `~/` 进入当前用户的主目录  
   `.bashrc` 进入bashrc文件 (.为隐藏文件)
   --> 使得当前shell写入bashrc文件  
@@ -32,6 +83,7 @@ $ echo "It's a test" > share_dir/test.txt // test
 - 修改bash `vim ~/.bashrc`
 
 # echo
+
 - `echo "string" >> ~/.bashrc`  
 
 - `echo "string"`: 在屏幕上显示字符串  
@@ -39,34 +91,43 @@ $ echo "It's a test" > share_dir/test.txt // test
 - `echo "string" >>`: 将字符串添加到指定文件
 
 # export 
+
 - `export ROS_PACKAGE_PATH=/home/user/ros/ros-pkg:/another/path`: 定义环境变量, 并用`=`赋值
 - `export PATH="$HOME/bin:$PATH"` 类似地，这句话将`$HOME/bin` 添加到`$PATH`(可执行文件的路径)上去
 
 # other
+
 - `pwd` Print Working Directory
 
 # touch 
+
 - `touch [filename]` 新建文件
 
 # cd
+
 - `cd -` 显示当前路径
 
 # chmod (change mode)
+
 https://www.runoob.com/linux/linux-comm-chmod.html
 
 - `chmod +x [filename]`： 增加文件的executable权限
 
 # terminal
+
 - `ctrl + shift + T` 打开新的子terminal
 
 # mkdir
+
 - `mkdir [path/foldername]`
 - `mkdir -p [path/foldername]`: `-p` 可以递归创建子文件夹
 
 # PATH
+
 - `echo $PATH`: 打印一串路径，代表着如果我运行一个命令，系统会根据PATH查找是否存在可执行文件(文件名作为命令名) 使用
 
 # change PATH(permenent)
+
 ```
 vim ~/.bashrc
 export PATH=$HOME/bin:$PATH ## 1. add in bottom; 2. can be changed with any other path
@@ -74,14 +135,17 @@ source ~/.bashrc
 ```
 
 # vim
+
 - use `u` to withdraw
 
 # command
+
 - use `ctrl + shift + T` 打开新的子terminal 
 
 # git
 
 ## git branch
+
 - `git branch`: 列出本地存在的分支，并且在当前分支的前面用"*"标记
 - `git branch branchName`: 创建新分支
 - `git branch -d branchName`: 删除分支，如果未merge，那么会失败; 用`git branch -D dev`强制删除
@@ -91,15 +155,18 @@ source ~/.bashrc
 
 
 ## git checkout
+
 - `git checkout branchName`: 切换到目标分支 e.g. `git checkout master`
 - `git checkout -b branchName`: 创建新分支且切换到这个分支，等于`git branch branchName + git checkout branchName`
 - `git checkout fileName`: 放弃单个文件的修改
 - `git checkout .`: 放弃当前目录的修改
 
 ## git clone
+
 - `git clone --depth=1 address`: 只clone最近一次commit的一个分支
 
 # tmux
+
 - `tmux`: 打开tmux窗口
 - `tmux new -s <session-name>`: 新建会话
 - `tmux detach`: 退出但是后台仍在运行
@@ -107,4 +174,5 @@ source ~/.bashrc
 - `tmux attach -t <session-name>`: 重新接入已存在的会话
 
 ## 使用`ctrl + b` 在会话内进行tmux操作
+
 - `ctrl + b + d` 等于 `tmux detach`: 分离会话
