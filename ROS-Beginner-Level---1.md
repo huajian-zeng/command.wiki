@@ -144,7 +144,8 @@ $ cd -
 - `rosmsg show [message type]` 查看message
   - `rosmsg show beginner_tutorials/Num` -- example1
   - `rosmsg show Num` -- example2
-
+- `rostopic echo [topic]` 获取指定topic的message。**(可用于查看message 数据流)**
+此时运行echo的terminal也subscribe了topic的信息，因此在**rqt-graph**中可以看到rostopic
 ## srv 
 - `rossrv show [service type]` 查看service
   - `rossrv show beginner_tutorials/AddTwoInts` -- example1
