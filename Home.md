@@ -1,9 +1,10 @@
 Welcome to the Jianjian-18.github.io wiki!
-# Important Important General Knowledge
+# Important General Knowledge
 
 - [Editing Linux command comments](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Linux-command-comments)
 - [Python](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Python---1)
 - [Conda](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/Conda-1)
+
 # Note of Dive into Deep Learning
 - [Data Manipulation](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.1-Data-Manipulation)
 - [Data Preprocessing](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.2-Data-Preprocessing)
