@@ -1,6 +1,6 @@
 # 理解conda
 
-参考(这里)[https://blog.csdn.net/hhhbada/article/details/104524050]
+参考[这里](https://blog.csdn.net/hhhbada/article/details/104524050)
 
 - conda带有虚拟环境，也就是说做什么事需要什么环境
 
