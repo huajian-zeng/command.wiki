@@ -7,7 +7,7 @@ Welcome to the Jianjian-18.github.io wiki!
 
 # ROS
 - [ROS Beginner Level](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/ROS-Beginner-Level)
-- [ROS Intermediate Level (Python)](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/ROS-Beginner-Level-2-(Python)-&-Intermediate)
+- [ROS Intermediate Level (Python)](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/ROS Intermediate Level (Python))
 
 # Note of Dive into Deep Learning
 - [Data Manipulation](https://github.com/Jianjian-18/Jianjian-18.github.io/wiki/2.1-Data-Manipulation)
