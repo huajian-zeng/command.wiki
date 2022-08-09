@@ -1,8 +1,8 @@
 # Conda 安装
 
 ```
-wget https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-2021.11-Linux-x86_64.sh // 下载包
-bash Anaconda3-2021.11-Linux-x86_64.sh // 一路yes
+wget https://repo.anaconda.com/archive/Anaconda3-2022.05-Linux-x86_64.sh // 下载包
+bash Anaconda3-2022.05-Linux-x86_64.sh // 一路yes
 ```
 
 - `source ~/.bashrc` 一次source激活base环境
