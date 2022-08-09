@@ -176,3 +176,11 @@ source ~/.bashrc
 ## 使用`ctrl + b` 在会话内进行tmux操作
 
 - `ctrl + b + d` 等于 `tmux detach`: 分离会话
+
+# rm
+## rm  test.txt 
+rm：是否删除 一般文件 "test.txt"? y  
+## rm  homework  
+rm: 无法删除目录"homework": 是一个目录  
+## rm  -r  homework  
+rm：是否删除 目录 "homework"? y 
