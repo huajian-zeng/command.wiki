@@ -165,6 +165,14 @@ source ~/.bashrc
 
 - `git clone --depth=1 address`: 只clone最近一次commit的一个分支
 
+## interaction with remote branch
+[Useful links](https://blog.csdn.net/astonishqft/article/details/83029490)
+
+- `git branch -a`: 查看所有的远程分支
+- `git checkout -b <本地分支名> <origin/远程分支名>`: 将远程分支拉取到本地
+- `git branch -vv`: 查看本地分支以及追踪的远程分支
+- `git push -u <远程主机名> <本地分支名>:<远程分支名>`: 将本地分支推送到远程分支  
+example: `git push -u origin dev:integration`
 # tmux
 
 - `tmux`: 打开tmux窗口
