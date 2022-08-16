@@ -41,6 +41,9 @@ conda update --all
  
 #更新python
 conda update python
+
+#取消自动启动base
+conda config --set auto_activate_base false
 ```
 
 # linux
