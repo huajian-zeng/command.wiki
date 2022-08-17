@@ -1,10 +1,15 @@
 # Conda 安装
 
+Anaconda:
 ```
 wget https://repo.anaconda.com/archive/Anaconda3-2022.05-Linux-x86_64.sh // 下载包
 bash Anaconda3-2022.05-Linux-x86_64.sh // 一路yes
 ```
-
+Miniconda:
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh 
+bash Miniconda3-latest-Linux-x86_64.sh
+```
 - `source ~/.bashrc` 一次source激活base环境
 - `conda update -n base -c defaults conda` 升级conda
 - `conda create -n your_env_name python=3.9` 创建虚拟环境，指定python等级 e.g. python为3.9
