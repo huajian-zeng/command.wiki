@@ -168,10 +168,18 @@ source ~/.bashrc
 - `git checkout -b branchName`: 创建新分支且切换到这个分支，等于`git branch branchName + git checkout branchName`
 - `git checkout fileName`: 放弃单个文件的修改
 - `git checkout .`: 放弃当前目录的修改
+- `git checkout -- file` 取消所有文件的修改
 
 ## git clone
 
 - `git clone --depth=1 address`: 只clone最近一次commit的一个分支
+
+## git reset
+
+- `git log`: 查看最近版本，使用 q + enter退出
+- `git reset --hard commit_id`: 回滚
+- `git reset --hard HEAD^`: 回滚上个版本，同理 `HEAD^^` 是回滚上两个版本
+- `git push origin`: 提交到远程分支
 
 ## interaction with remote branch
 [Useful links](https://blog.csdn.net/astonishqft/article/details/83029490)
