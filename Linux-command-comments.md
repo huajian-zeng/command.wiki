@@ -4,6 +4,9 @@ Anaconda:
 ```
 wget https://repo.anaconda.com/archive/Anaconda3-2022.05-Linux-x86_64.sh // 下载包
 bash Anaconda3-2022.05-Linux-x86_64.sh // 一路yes
+// stable version
+wget https://repo.anaconda.com/archive/Anaconda3-2020.11-Linux-x86_64.sh
+bash Anaconda3-2020.11-Linux-x86_64.sh
 ```
 Miniconda:
 ```
