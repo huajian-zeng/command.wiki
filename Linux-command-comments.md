@@ -50,7 +50,11 @@ conda update python
 #取消自动启动base
 conda config --set auto_activate_base false
 ```
+# WSL
 
+## In Powershell
+
+- wsl --list --verbose
 # linux
 
 - `ctrl + L` 打开地址栏
