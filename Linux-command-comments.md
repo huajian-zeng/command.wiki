@@ -56,7 +56,8 @@ conda config --set auto_activate_base false
 
 - `wsl --list --verbose` 查看所有正在运行的WSL发行版
 - `wsl --shutdown` 强制关闭WSL发行版
-- `wsl --set-version <分发版名称> <版本号>` 切换WSL1 或者 2, e.g. `wsl --set-version Ubuntu-18.04 2`
+- `wsl --set-version <WSL名称> <版本号>` 切换WSL1 或者 2, e.g. `wsl --set-version Ubuntu-18.04 2`
+- `wsl -t <WSL名称>` 退出WSL
 
 ## WSL控制工具: Lxrunoffline
 
