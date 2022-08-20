@@ -54,7 +54,10 @@ conda config --set auto_activate_base false
 
 ## In Powershell
 
-- wsl --list --verbose
+- `wsl --list --verbose` 查看所有正在运行的WSL发行版
+- `wsl --shutdown` 强制关闭WSL发行版
+- `wsl --set-version <分发版名称> <版本号>` 切换WSL1 或者 2, e.g. `wsl --set-version Ubuntu-18.04 2`
+
 # linux
 
 - `ctrl + L` 打开地址栏
