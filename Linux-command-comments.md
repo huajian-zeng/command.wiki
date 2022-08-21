@@ -204,6 +204,16 @@ source ~/.bashrc
 - `git branch -vv`: 查看本地分支以及追踪的远程分支
 - `git push -u <远程主机名> <本地分支名>:<远程分支名>`: 将本地分支推送到远程分支  
 example: `git push -u origin dev:integration`
+
+## Create new remote branch
+### Create from remote
+`git checkout -b <new branch> origin/<new branch>` 
+
+### Create from local
+```
+git checkout -b <new branch>  // 创建并切换到新分支
+git push origin <new branch>:<new branch> //推送新分支到远程，远程没有的分支会自动创建
+```
 # tmux
 
 - `tmux`: 打开tmux窗口
