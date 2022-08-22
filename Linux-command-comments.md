@@ -66,6 +66,9 @@ conda config --set auto_activate_base false
 
 - 操作见[链接](https://p3terx.com/archives/manage-wsl-with-lxrunoffline.html)
 
+## 访问WSL的文件
+
+- Windows下 打开我的电脑: `\\wsl$`
 # linux
 
 - `ctrl + L` 打开地址栏
