@@ -53,6 +53,15 @@ conda update python
 #取消自动启动base
 conda config --set auto_activate_base false
 ```
+# Cuda
+
+## 安装 [link](https://developer.nvidia.com/cuda-11.2.0-download-archive?target_os=Linux&target_arch=x86_64&target_distro=WSLUbuntu&target_version=20&target_type=runfilelocal)；3060不支持Cuda 11.2 以下版本，但11.6也不行
+```
+wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/cuda_11.2.0_460.27.04_linux.run
+sudo sh cuda_11.2.0_460.27.04_linux.run
+```
+
+
 # WSL
 
 ## In Powershell
