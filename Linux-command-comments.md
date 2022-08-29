@@ -101,6 +101,12 @@ tensor([1., 2.], device='cuda:0')
 ## 访问WSL的文件
 
 - Windows下 打开我的电脑: `\\wsl$`
+
+
+# Windows Terminal
+
+- `alt + shift + +` 左右分窗
+- `ctrl + shift + w` 取消分窗
 # linux
 
 - `ctrl + L` 打开地址栏
