@@ -61,6 +61,29 @@ wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/
 sudo sh cuda_11.2.0_460.27.04_linux.run
 ```
 
+## 针对RTX 3060 出错的游侠解决办法: sm_86 is not compatible with the current PyTorch 
+
+[有用的链接](https://discuss.pytorch.org/t/nvidia-geforce-rtx-3090-with-cuda-capability-sm-86-is-not-compatible-with-the-current-pytorch-installation/141940/17)  
+- 原因: conda环境中安装的torch附带的cuda版本不对
+- 测试: 
+```python
+python
+>>> import torch
+>>> torch.version.cuda
+>>> torch.cuda.get_arch_list()
+```
+
+- 解决办法:
+ 1. 如果使用`poetry`: 保证`pyproject.toml`里没有`torch`
+ 2. 清理torch： `pip uninstall torch`, 使用`pip list | grep torch` 和 `conda list | grep torch` 检查
+ 3. 使用wheel安装torch: `pip3 install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu113`
+ 4. 验证:
+```python
+python
+>>>import torch
+>>> torch.tensor([1.0, 2.0]).cuda()
+tensor([1., 2.], device='cuda:0')
+```
 
 # WSL
 
