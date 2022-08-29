@@ -61,7 +61,7 @@ wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/
 sudo sh cuda_11.2.0_460.27.04_linux.run
 ```
 
-## 针对RTX 3060 出错的游侠解决办法: sm_86 is not compatible with the current PyTorch 
+## 针对RTX 3060 出错的有效解决办法: sm_86 is not compatible with the current PyTorch 
 
 [有用的链接](https://discuss.pytorch.org/t/nvidia-geforce-rtx-3090-with-cuda-capability-sm-86-is-not-compatible-with-the-current-pytorch-installation/141940/17)  
 - 原因: conda环境中安装的torch附带的cuda版本不对
