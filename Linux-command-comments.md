@@ -289,3 +289,7 @@ rm：是否删除 一般文件 "test.txt"? y
 rm: 无法删除目录"homework": 是一个目录  
 ## rm  -r  homework  
 rm：是否删除 目录 "homework"? y 
+
+# tee
+
+- `something | tee <logpath>` 将命令行输出写入指定位置
