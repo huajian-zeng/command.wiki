@@ -237,6 +237,21 @@ source ~/.bashrc
 - `git reset --hard HEAD^`: 回滚上个版本，同理 `HEAD^^` 是回滚上两个版本
 - `git push origin`: 提交到远程分支
 
+## git merge
+
+- `git remote add <shortname> <links of remote repository>`: 自己fork的远程仓库是origin。这一步是为了获得真正原始的仓库
+e.g. `git remote add upstream https://github.com/ignc-research/arena2D.git`
+- `git fetch <shortname>`e.g. `git fetch upsteam`: 获取远程仓库的branch  
+将会看到
+```
+From git://github.com/octocat/Spoon-Knife.git
+ * [new branch]      gh-pages   -> upstream/gh-pages
+ * [new branch]      master     -> upstream/main
+```
+- `git merge upstream/main`： 将当前本地分支与远程仓库分支合并。对merge而言，是当前本地分支**获取**远程分支的内容
+- `git pull upstream/main`: 如果知道目标分支，以上的`fetch`和`merge`操作等于`pull`
+
+
 ## interaction with remote branch
 [Useful links](https://blog.csdn.net/astonishqft/article/details/83029490)
 
