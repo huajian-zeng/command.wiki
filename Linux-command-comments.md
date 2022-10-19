@@ -270,6 +270,19 @@ example: `git push -u origin dev:integration`
 git checkout -b <new branch>  // 创建并切换到新分支
 git push origin <new branch>:<new branch> //推送新分支到远程，远程没有的分支会自动创建
 ```
+
+## git ssh
+
+- 首先生成ssh pair. see[links](https://docs.gitlab.com/ee/user/ssh.html#generate-an-ssh-key-pair)
+生成后分为**公钥 (.pub)后缀** 及 **私钥(无后缀)**
+- 在 gitlab -> performance -> ssh-key 加入公钥的内容
+- 在 `.ssh` 新建config文件, 写入类似内容
+```
+Host gitlab.lrz.de
+  Preferredauthentications publickey
+  IdentityFile ~/.ssh/#your-private-key-file#
+```
+- git clone 即可
 # tmux
 
 - `tmux`: 打开tmux窗口
