@@ -85,6 +85,11 @@ python
 tensor([1., 2.], device='cuda:0')
 ```
 
+# 下载及解压
+
+- `wget -c <url>` 下载目标，-c表示如果终端可以恢复下载
+- `tar zxvf <target>` 解压目标
+
 # WSL
 
 ## In Powershell
