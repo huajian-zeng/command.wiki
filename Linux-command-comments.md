@@ -89,6 +89,7 @@ tensor([1., 2.], device='cuda:0')
 
 - `wget -c <url>` 下载目标，-c表示如果终端可以恢复下载
 - `tar zxvf <target>` 解压目标
+- `tree -L 1` 查看目录结构  
 
 # WSL
 
