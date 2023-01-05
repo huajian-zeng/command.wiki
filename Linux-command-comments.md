@@ -84,13 +84,6 @@ python
 >>> torch.tensor([1.0, 2.0]).cuda()
 tensor([1., 2.], device='cuda:0')
 ```
-
-# 下载及解压
-
-- `wget -c <url>` 下载目标，-c表示如果终端可以恢复下载
-- `tar zxvf <target>` 解压目标
-- `tree -L 1` 查看目录结构  
-
 # WSL
 
 ## In Powershell
@@ -137,6 +130,21 @@ $ echo "It's a test" > share_dir/test.txt // test
 
 
 ![Share2.jpg](https://s2.loli.net/2022/06/05/qEUyVpAB3Zc51sf.jpg)
+
+# 下载及解压
+
+- `wget -c <url>` 下载目标，-c表示如果终端可以恢复下载
+- `tar zxvf <target>` 解压目标
+- `tree -L 1` 查看目录结构  
+
+# 搜索 find
+
+- `find / -name 'interfaces'`: 查找所有名为 interfaces的文件
+
+# 查看空间 df & dh
+
+- `df -h` 查看磁盘的剩余空间和每个根路径的分区大小
+- `du -sh` 返回当前目录的大小
 
 # source
 
