@@ -251,7 +251,7 @@ source ~/.bashrc
 - `git reset --hard HEAD^`: 回滚上个版本，同理 `HEAD^^` 是回滚上两个版本
 - `git push origin`: 提交到远程分支
 
-## git merge
+## git fetch/git merge 获取远程的更新
 
 - `git remote add <shortname> <links of remote repository>`: 自己fork的远程仓库是origin。这一步是为了获得真正原始的仓库
 e.g. `git remote add upstream https://github.com/ignc-research/arena2D.git`
