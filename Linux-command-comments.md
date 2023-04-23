@@ -297,6 +297,7 @@ Host gitlab.lrz.de
   IdentityFile ~/.ssh/#your-private-key-file#
 ```
 - git clone 即可
+
 # tmux
 
 - `tmux`: 打开tmux窗口
@@ -320,3 +321,11 @@ rm：是否删除 目录 "homework"? y
 # tee
 
 - `something | tee <logpath>` 将命令行输出写入指定位置
+
+# ssh
+
+- ssh 访问: `ssh -Y -p <Port> username@hostname`
+- ssh 远程文件传本地(在本地上): `scp -P <Port> username@hostname:/path/to/remote/file /path/to/local/file`
+- ssh 远程文件夹传本地(在本地上): `scp -P <Port> -r username@hostname:/path/to/remote/file /path/to/local/file`
+- ssh 本地文件到远程(在本地上): `scp /path/to/local/file -P <Port> username@hostname:/path/to/remote/file`
+- use `-v` to debug 
