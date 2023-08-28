@@ -134,8 +134,12 @@ $ echo "It's a test" > share_dir/test.txt // test
 # 下载及解压
 
 - `wget -c <url>` 下载目标，-c表示如果终端可以恢复下载
-- `tar zxvf <target>` 解压目标
 - `tree -L 1` 查看目录结构  
+- `tar -zxvf filename.tar.gz` 解压 tar.gz 文件
+- `tar -czvf filename.tar.gz file1 file2 ...` 压缩 tar.gz 文件
+- `tar -jxvf filename.tar.bz2` 解压 tar.bz2 文件
+- `tar -xvf filename.tar` 解压 tar 文件
+
 
 # 搜索 find
 
