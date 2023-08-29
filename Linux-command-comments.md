@@ -291,16 +291,56 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 
 ## git ssh
 
-- 首先生成ssh pair. see[links](https://docs.gitlab.com/ee/user/ssh.html#generate-an-ssh-key-pair)
-生成后分为**公钥 (.pub)后缀** 及 **私钥(无后缀)**
-- 在 gitlab -> performance -> ssh-key 加入公钥的内容
-- 在 `.ssh` 新建config文件, 写入类似内容
-```
-Host gitlab.lrz.de
-  Preferredauthentications publickey
-  IdentityFile ~/.ssh/#your-private-key-file#
-```
-- git clone 即可
+1. **检查是否已存在 SSH 密钥对**:
+    ```bash
+    ls -al ~/.ssh
+    ```
+    如果您看到 `id_rsa.pub` 和 `id_rsa` 这样的文件，则表示您已有一个 SSH 密钥对。
+
+2. **生成新的 SSH 密钥对**:
+    如果您还没有 SSH 密钥对或想要创建一个新的，运行：
+    ```bash
+    ssh-keygen -t rsa -b 4096 -C "zenghuajian97@gmail.com"
+    ```
+    按提示操作。当系统询问您保存密钥的位置时，可以按 Enter 使用默认位置，或指定其他位置。
+
+3. **确保 ssh-agent 正在运行**:
+    ```bash
+    eval "$(ssh-agent -s)"
+    ```
+
+4. **添加私钥到 ssh-agent**:
+    ```bash
+    ssh-add ~/.ssh/id_rsa
+    ```
+
+5. **复制公钥内容**:
+    可以使用以下命令将内容复制到剪贴板（需要有 `xclip`，如果没有可以使用 `apt-get install xclip` 安装）：
+    ```bash
+    xclip -sel clip < ~/.ssh/id_rsa.pub
+    ```
+
+    或者你可以手动打开并复制内容：
+    ```bash
+    cat ~/.ssh/id_rsa.pub
+    ```
+
+6. **将 SSH 公钥添加到 GitHub**:
+
+    - 打开 GitHub 并登录到您的帐户。
+    - 在页面右上角，点击您的头像，然后选择 “Settings”（设置）。
+    - 在左侧边栏，点击 “SSH and GPG keys”（SSH 和 GPG 密钥）。
+    - 点击右上角的 “New SSH key”（新建 SSH 密钥）按钮。
+    - 在 “Title”（标题）字段中，为新密钥输入一个描述性名称。
+    - 在 “Key”（密钥）字段中，粘贴复制的公钥内容。
+    - 点击 “Add SSH key”（添加 SSH 密钥）按钮。
+
+7. **测试连接**:
+    ```bash
+    ssh -T git@github.com
+    ```
+    如果看到 "You've successfully authenticated..." 或类似的消息，那么表示您已成功设置 SSH。
+
 
 # tmux
 
@@ -333,3 +373,11 @@ rm：是否删除 目录 "homework"? y
 - ssh 远程文件夹传本地(在本地上): `scp -P <Port> -r username@hostname:/path/to/remote/file /path/to/local/file`
 - ssh 本地文件到远程(在本地上): `scp /path/to/local/file -P <Port> username@hostname:/path/to/remote/file`
 - use `-v` to debug 
+
+# watch
+
+- 监控窗口例如 `nvidia-smi`: `watch -n 0.1 nvidia-smi`
+
+# tensorboard
+
+- 打开tensorboard，指定logdir & port: `tensorboard --logdir=runs --port=6006`
