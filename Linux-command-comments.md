@@ -341,6 +341,7 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
     ```
     如果看到 "You've successfully authenticated..." 或类似的消息，那么表示您已成功设置 SSH。
 
+- `ssh-copy-id <server name>` 将公钥复制到服务器上以避免输密码 
 
 # tmux
 
