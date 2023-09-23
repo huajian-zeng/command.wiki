@@ -269,7 +269,9 @@ From git://github.com/octocat/Spoon-Knife.git
 - `git merge upstream/main`： 将当前本地分支与远程仓库分支合并。对merge而言，是当前本地分支**获取**远程分支的内容
 - `git pull upstream/main`: 如果知道目标分支，以上的`fetch`和`merge`操作等于`pull`
 
+## git 获取 SHA 号
 
+- `git rev-parse --short HEAD` 获取当前commit的SHA号
 ## interaction with remote branch
 [Useful links](https://blog.csdn.net/astonishqft/article/details/83029490)
 
@@ -381,3 +383,4 @@ rm：是否删除 目录 "homework"? y
 # tensorboard
 
 - 打开tensorboard，指定logdir & port: `tensorboard --logdir=runs --port=6006`
+
