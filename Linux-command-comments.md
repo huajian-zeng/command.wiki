@@ -344,7 +344,7 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 
 
 # tmux
-
+[Links](https://www.ruanyifeng.com/blog/2019/10/tmux.html)
 - `tmux`: 打开tmux窗口
 - `tmux new -s <session-name>`: 新建会话
 - `tmux detach`: 退出但是后台仍在运行
@@ -353,7 +353,7 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 
 ## 使用`ctrl + b` 在会话内进行tmux操作
 
-- `ctrl + b + d` 等于 `tmux detach`: 分离会话
+- `ctrl + b + d` 等于 `tmux detach`: 分离会话(注意是先按ctrl+b, 松开后再按d)
 
 # rm
 ## rm  test.txt 
