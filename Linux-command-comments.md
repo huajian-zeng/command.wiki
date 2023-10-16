@@ -344,8 +344,9 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
     如果看到 "You've successfully authenticated..." 或类似的消息，那么表示您已成功设置 SSH。
 
 
-# tmux
 
+# tmux
+[Links](https://www.ruanyifeng.com/blog/2019/10/tmux.html)
 - `tmux`: 打开tmux窗口
 - `tmux new -s <session-name>`: 新建会话
 - `tmux detach`: 退出但是后台仍在运行
@@ -354,7 +355,7 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 
 ## 使用`ctrl + b` 在会话内进行tmux操作
 
-- `ctrl + b + d` 等于 `tmux detach`: 分离会话
+- `ctrl + b + d` 等于 `tmux detach`: 分离会话(注意是先按ctrl+b, 松开后再按d)
 
 # rm
 ## rm  test.txt 
@@ -375,7 +376,8 @@ rm：是否删除 目录 "homework"? y
 - ssh 远程文件夹传本地(在本地上): `scp -P <Port> -r username@hostname:/path/to/remote/file /path/to/local/file`
 - ssh 本地文件到远程(在本地上): `scp /path/to/local/file -P <Port> username@hostname:/path/to/remote/file`
 - use `-v` to debug 
-
+- ssh 端口转发: `ssh -N -f -L localhost:6006:localhost:8008 huajian.zeng@10.3.14.20` 第一个是本地的端口，第二个是server的端口，最后是server的ip
+- `ssh-copy-id <server name>` 将公钥复制到服务器上以避免输密码 
 # watch
 
 - 监控窗口例如 `nvidia-smi`: `watch -n 0.1 nvidia-smi`
