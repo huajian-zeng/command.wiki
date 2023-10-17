@@ -244,9 +244,16 @@ source ~/.bashrc
 - `git checkout .`: 放弃当前目录的修改
 - `git checkout -- file` 取消所有文件的修改
 
-## git clone
-
-- `git clone --depth=1 address`: 只clone最近一次commit的一个分支
+## git stash
+- `git stash save <message>`: 存储当前更新，message是可选的备注
+- `git stash list`: 查看存储的更新
+- `git stash apply[--index] [<stash>]`: 恢复最近的更新，但是不删除stash内容
+    - `git stash apply stash@{$num}`
+- `git stash pop [--index] [<stash>]`: 恢复最近的更新，并删除stash内容
+    - `git stash pop stash@{$num}`
+- `git stash drop [<stash>]`: 删除stash内容
+    - `git stash drop stash@{$num}`
+- `git stash clear`: 删除所有stash内容
 
 ## git reset
 
@@ -266,7 +273,7 @@ From git://github.com/octocat/Spoon-Knife.git
  * [new branch]      gh-pages   -> upstream/gh-pages
  * [new branch]      master     -> upstream/main
 ```
-- `git merge upstream/main`： 将当前本地分支与远程仓库分支合并。对merge而言，是当前本地分支**获取**远程分支的内容
+- `git merge upstream/main`： 将当前本地分支与远程仓库分支合并。对merge而言，是当前本地分支 **获取** 远程分支的内容
 - `git pull upstream/main`: 如果知道目标分支，以上的`fetch`和`merge`操作等于`pull`
 
 ## git 获取 SHA 号
@@ -356,7 +363,11 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 ## 使用`ctrl + b` 在会话内进行tmux操作
 
 - `ctrl + b + d` 等于 `tmux detach`: 分离会话(注意是先按ctrl+b, 松开后再按d)
-
+- `Ctrl + b + %` 划分左右网格
+- `Ctrl + b + "` 划分上下网格
+- `Ctrl + b + 方向键` 切换网格
+- `Ctrl + b + x` 关闭当前网格
+- `Ctrl + b + z` 最大化当前网格，再用一次会变回原来的网格
 # rm
 ## rm  test.txt 
 rm：是否删除 一般文件 "test.txt"? y  
@@ -386,3 +397,5 @@ rm：是否删除 目录 "homework"? y
 
 - 打开tensorboard，指定logdir & port: `tensorboard --logdir=runs --port=6006`
 
+# ncdu
+- `ncdu`: 文件管理系统，查看存储空间，使用 `d` 快速清理空间
