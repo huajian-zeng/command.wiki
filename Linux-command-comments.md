@@ -368,6 +368,8 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
 - `Ctrl + b + 方向键` 切换网格
 - `Ctrl + b + x` 关闭当前网格
 - `Ctrl + b + z` 最大化当前网格，再用一次会变回原来的网格
+- `Ctrl + b + :` 进入命令行模式 + `set -g mouse on` 设置滚轮
+
 # rm
 ## rm  test.txt 
 rm：是否删除 一般文件 "test.txt"? y  
