@@ -402,3 +402,6 @@ rm：是否删除 目录 "homework"? y
 
 # ncdu
 - `ncdu`: 文件管理系统，查看存储空间，使用 `d` 快速清理空间
+
+# linux matlab
+- `matlab -nodesktop -nosplash -r <matlabfile>`: 在linux中运行matlab脚本
