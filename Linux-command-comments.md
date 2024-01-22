@@ -398,6 +398,7 @@ rm：是否删除 目录 "homework"? y
 # tensorboard
 
 - 打开tensorboard，指定logdir & port: `tensorboard --logdir=runs --port=6006`
+- 在tensorboard中可视化多个日志文件: `tensorboard --logdir_spec=name1:path_to_logs1,name2:path_to_logs2,...`
 
 # ncdu
 - `ncdu`: 文件管理系统，查看存储空间，使用 `d` 快速清理空间
