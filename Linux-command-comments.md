@@ -391,6 +391,7 @@ rm：是否删除 目录 "homework"? y
 - use `-v` to debug 
 - ssh 端口转发: `ssh -N -f -L localhost:6006:localhost:8008 huajian.zeng@10.3.14.20` 第一个是本地的端口，第二个是server的端口，最后是server的ip
 - `ssh-copy-id <server name>` 将公钥复制到服务器上以避免输密码 
+- ssh 远程可视化(linux - linux): `ssh -X user@server_name`
 # watch
 
 - 监控窗口例如 `nvidia-smi`: `watch -n 0.1 nvidia-smi`
