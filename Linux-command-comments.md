@@ -406,4 +406,9 @@ rm：是否删除 目录 "homework"? y
 
 # linux matlab
 - Ubuntu 本地 matlab + vscode 教学 https://muzing.top/posts/52276c1/
+- Ubuntu 中分辨率过小问题
+```
+s = settings;s.matlab.desktop.DisplayScaleFactor;
+s.matlab.desktop.DisplayScaleFactor.PersonalValue = 1.7
+```
 - `matlab -nodesktop -nosplash -r <matlabfile>`: 在linux中运行matlab脚本
