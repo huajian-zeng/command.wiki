@@ -405,10 +405,24 @@ rm：是否删除 目录 "homework"? y
 - `ncdu`: 文件管理系统，查看存储空间，使用 `d` 快速清理空间
 
 # linux matlab
-- Ubuntu 本地 matlab + vscode 教学 https://muzing.top/posts/52276c1/
+- Ubuntu 本地 matlab + vscode 教学 ([Links](https://muzing.top/posts/52276c1/))
 - Ubuntu 中分辨率过小问题
 ```
 s = settings;s.matlab.desktop.DisplayScaleFactor;
 s.matlab.desktop.DisplayScaleFactor.PersonalValue = 1.7
 ```
 - `matlab -nodesktop -nosplash -r <matlabfile>`: 在linux中运行matlab脚本
+
+
+# Ubuntu Files system configuration
+
+- `sudo fdisk -l`: 查看磁盘分区
+- `df -h`: 查看磁盘使用情况
+- `lsblk`: 查看磁盘挂载情况
+- `sudo blkid`: 查看磁盘UUID
+- `sudo mount /dev/sdb1 /mnt`: 挂载磁盘
+- `sudo umount /mnt`: 卸载磁盘
+- `sudo vim /etc/fstab`: 配置开机自动挂载
+
+- 使用APP查看:
+    - `sudo gparted`: 图形化查看磁盘分区 ([Links](https://blog.csdn.net/thy0000/article/details/122882955))
