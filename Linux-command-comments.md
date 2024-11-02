@@ -101,6 +101,8 @@ tensor([1., 2.], device='cuda:0')
 
 - Windows下 打开我的电脑: `\\wsl$`
 
+## 删除因从windows复制产生的`.Identifier`
+- `find . -name "*:Zone.Identifier" -type f -delete`
 
 # Windows Terminal
 
