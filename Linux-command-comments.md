@@ -428,3 +428,11 @@ s.matlab.desktop.DisplayScaleFactor.PersonalValue = 1.7
 
 - 使用APP查看:
     - `sudo gparted`: 图形化查看磁盘分区 ([Links](https://blog.csdn.net/thy0000/article/details/122882955))
+
+# Bluetooth keyboard
+```bash
+bluetoothctl
+devices # copy devices IP
+
+pair <IP>
+```
