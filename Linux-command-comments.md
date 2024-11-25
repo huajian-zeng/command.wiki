@@ -352,8 +352,11 @@ git push origin <new branch>:<new branch> //推送新分支到远程，远程没
     ```
     如果看到 "You've successfully authenticated..." 或类似的消息，那么表示您已成功设置 SSH。
 
-
-
+## git commit
+- 使用`git config --global core.editor "code --wait"`设置在vscode中打开commit页面, `ctrl+S`保存
+- `git commit`
+- `git commit -m "message"` 简短备注
+- `git commit --amend` 修改
 # tmux
 [Links](https://www.ruanyifeng.com/blog/2019/10/tmux.html)
 - `tmux`: 打开tmux窗口
