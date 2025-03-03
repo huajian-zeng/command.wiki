@@ -439,3 +439,17 @@ devices # copy devices IP
 
 pair <IP>
 ```
+
+
+# PDB
+
+- 基本使用: `pdb.set_trace()`  
+n (next) —— 执行下一行代码  
+s (step) —— 进入函数内部  
+c (continue) —— 继续执行到下一个断点  
+q (quit) —— 退出调试器  
+p 变量名 —— 打印变量值  
+locals() / globals() —— 查看局部/全局变量  
+
+- 打印shape  
+`pp {k: v.shape for k, v in locals().items() if hasattr(v, "shape")}`
