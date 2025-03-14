@@ -453,3 +453,11 @@ locals() / globals() —— 查看局部/全局变量
 
 - 打印shape  
 `pp {k: v.shape for k, v in locals().items() if hasattr(v, "shape")}`
+
+# gdown: 从google drive下载文件
+
+- `pip install gdown`
+
+- 下载文件: `gdown <file_id>`
+
+- 下载文件夹: `gdown --folder --id <folder_id>`
