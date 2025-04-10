@@ -68,9 +68,9 @@ sudo sh cuda_11.2.0_460.27.04_linux.run
 - 测试: 
 ```python
 python
->>> import torch
->>> torch.version.cuda
->>> torch.cuda.get_arch_list()
+import torch
+orch.version.cuda
+torch.cuda.get_arch_list()
 ```
 
 - 解决办法:
@@ -80,9 +80,9 @@ python
  4. 验证:
 ```python
 python
->>>import torch
->>> torch.tensor([1.0, 2.0]).cuda()
-tensor([1., 2.], device='cuda:0')
+import torch
+torch.tensor([1.0, 2.0]).cuda()
+# tensor([1., 2.], device='cuda:0')
 ```
 # WSL
 
