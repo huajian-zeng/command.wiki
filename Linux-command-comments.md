@@ -69,7 +69,7 @@ sudo sh cuda_11.2.0_460.27.04_linux.run
 ```python
 python
 import torch
-orch.version.cuda
+torch.version.cuda
 torch.cuda.get_arch_list()
 ```
 
