@@ -461,3 +461,9 @@ locals() / globals() —— 查看局部/全局变量
 - 下载文件: `gdown <file_id>`
 
 - 下载文件夹: `gdown --folder --id <folder_id>`
+
+
+# venv
+
+- 创建环境: `python -m venv <env_name>`
+- 激活环境: `source <env_name>/bin/activate`
