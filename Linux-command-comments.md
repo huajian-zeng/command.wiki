@@ -96,6 +96,7 @@ torch.tensor([1.0, 2.0]).cuda()
 ## WSL控制工具: Lxrunoffline
 
 - 操作见[链接](https://p3terx.com/archives/manage-wsl-with-lxrunoffline.html)
+- 移除WSL: [链接](https://chatgpt.com/share/682088b0-e064-8009-842a-5f1a968a3bd0)
 
 ## 访问WSL的文件
 
