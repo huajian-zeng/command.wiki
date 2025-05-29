@@ -1,3 +1,19 @@
+# 好的commit习惯
+| 类型       | 说明                                       | 示例                                     |
+|------------|--------------------------------------------|------------------------------------------|
+| `feat`     | 引入新功能                                 | `feat: add 6D rotation conversion`       |
+| `fix`      | 修复 bug                                   | `fix: correct gradient clipping issue`   |
+| `refactor` | 重构代码（不影响功能逻辑）                 | `refactor: simplify loss computation`    |
+| `perf`     | 性能优化                                   | `perf: improve data loader speed`        |
+| `style`    | 代码格式更改（不影响功能，例如空格、缩进） | `style: format code with black`          |
+| `docs`     | 仅修改文档                                 | `docs: update usage section in README`   |
+| `test`     | 添加或修改测试代码                         | `test: add unit test for rotation utils` |
+| `chore`    | 杂项任务（构建过程、辅助工具等）           | `chore: update .gitignore rules`         |
+| `build`    | 构建系统或依赖更改                         | `build: modify setup.py for pip install` |
+| `ci`       | CI 配置或脚本更改                          | `ci: fix GitHub Actions Python version`  |
+| `revert`   | 回退先前的提交                             | `revert: undo faulty matrix refactor`    |
+
+
 # Conda 安装
 
 Anaconda:
