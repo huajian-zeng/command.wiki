@@ -475,6 +475,8 @@ locals() / globals() —— 查看局部/全局变量
 - 打印shape  
 `pp {k: v.shape for k, v in locals().items() if hasattr(v, "shape")}`
 
+- 打印字典内的shape
+`{k: v.shape if hasattr(v, 'shape') else type(v) for k, v in batch.items()}`
 # gdown: 从google drive下载文件
 
 - `pip install gdown`
