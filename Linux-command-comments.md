@@ -14,7 +14,9 @@
 | `ci`       | CI 配置或脚本更改                          | `ci: fix GitHub Actions Python version`  |
 | `revert`   | 回退先前的提交                             | `revert: undo faulty matrix refactor`    |
 
+# Slurm的使用
 
+- [这里](https://github.com/zenghjian/slurm-tutorial)
 # Conda 安装
 
 Anaconda:
