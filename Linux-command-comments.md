@@ -1,3 +1,34 @@
+# Claude Code Workflow
+
+[Claude Code: Best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices)
+
+1. **Ask Claude to read relevant files, images, or URLs**
+
+```bash
+# general pointers or specific filenames
+read the file that <target functionality> 
+read <target file>
+use subagents to verify details
+```
+
+2. **Ask Claude to make a plan for how to approach a specific problem**.
+
+```bash
+think / think hard / think harder / ultrathink
+make a plan for how to approach <target problem>
+create a document or a GitHub issue with its plan for potential reset to this spot
+```
+
+3. **Ask Claude to implement its solution in code**.
+
+```bash
+implement code. explicitly verify the reasonableness of its solution as it implements pieces of the solution.
+```
+
+4. **Ask Claude to commit the result and create a pull request**.
+```bash
+update any READMEs or changelogs with an explanation of what it just did.
+```
 
 # 好的commit习惯
 | 类型       | 说明                                       | 示例                                     |
