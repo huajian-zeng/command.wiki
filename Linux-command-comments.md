@@ -1,7 +1,18 @@
 # Claude Code Workflow
 
 [Claude Code: Best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices)
+[My Claude Code Workflow And Personal Tips](https://thegroundtruth.substack.com/p/my-claude-code-workflow-and-personal-tips)
 
+0. **构建 docs/ROADMAP.md & tasks/**
+
+这是和claude唯一交互的窗口,把需求解读后放入ROADMAP，在tasks中构建具体的子任务md
+
+把这几句加入`ROADMAP.md`
+```bash
+See @docs/ROADMAP.md for current status and next steps.
+Task-based development workflow with numbered tasks in `/tasks` directory.
+ultrathink before you start.
+```
 1. **Ask Claude to read relevant files, images, or URLs**
 
 ```bash
