@@ -11,6 +11,7 @@
 ```bash
 See @docs/ROADMAP.md for current status and next steps.
 Task-based development workflow with numbered tasks in `/tasks` directory.
+For each point of tasks, you should add test and stop waiting for approval.
 ultrathink before you start.
 ```
 1. **Ask Claude to read relevant files, images, or URLs**
