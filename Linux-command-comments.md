@@ -60,6 +60,9 @@ update any READMEs or changelogs with an explanation of what it just did.
 # Slurm的使用
 
 - [这里](https://github.com/zenghjian/slurm-tutorial)
+
+- 查看完整任务名
+`squeue -u zehu --format="%.18i %.30j %.8u %.2t %.10M %.6D %R"`
 # Conda 安装
 
 Anaconda:
