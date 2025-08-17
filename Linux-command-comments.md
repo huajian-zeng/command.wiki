@@ -57,6 +57,12 @@ update any READMEs or changelogs with an explanation of what it just did.
 | `ci`       | CI 配置或脚本更改                          | `ci: fix GitHub Actions Python version`  |
 | `revert`   | 回退先前的提交                             | `revert: undo faulty matrix refactor`    |
 
+# 5090 驱动安装
+- [参考](https://www.bilibili.com/video/BV1x4VdzJEE1/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=d66a0b3c5f7ea243d8840c88f2a6cbb3)
+```bash
+sudo ubuntu-drivers list --gpgpu
+sudo apt install nvidia-driver-570-server-open
+```
 # Slurm的使用
 
 - [这里](https://github.com/zenghjian/slurm-tutorial)
