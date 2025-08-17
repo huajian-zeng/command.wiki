@@ -57,12 +57,6 @@ update any READMEs or changelogs with an explanation of what it just did.
 | `ci`       | CI 配置或脚本更改                          | `ci: fix GitHub Actions Python version`  |
 | `revert`   | 回退先前的提交                             | `revert: undo faulty matrix refactor`    |
 
-# 5090 驱动安装
-- [参考](https://www.bilibili.com/video/BV1x4VdzJEE1/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=d66a0b3c5f7ea243d8840c88f2a6cbb3)
-```bash
-sudo ubuntu-drivers list --gpgpu
-sudo apt install nvidia-driver-570-server-open
-```
 # Slurm的使用
 
 - [这里](https://github.com/zenghjian/slurm-tutorial)
@@ -125,7 +119,28 @@ conda update python
 conda config --set auto_activate_base false
 ```
 # Cuda
+# 检查cuda有效性
+```bash
+python -c "import torch; print('CUDA available:', torch.cuda.is_available()); print('Device count:', torch.cuda.device_count()); print('Current device:', torch.cuda.current_device()); 
+[print(f'Device {i}: {torch.cuda.get_device_name(i)}, Memory: {torch.cuda.get_device_properties(i).total_memory/1024**3:.2f} GB, Compute Capability: {torch.cuda.get_device_properties(i).major}.{torch.cuda.get_device_properties(i).minor}') for i in range(torch.cuda.device_count())]"
+```
 
+# 5060TI及5090 安装
+
+## 驱动安装
+- [参考](https://www.bilibili.com/video/BV1x4VdzJEE1/?spm_id_from=333.1007.top_right_bar_window_history.content.click&vd_source=d66a0b3c5f7ea243d8840c88f2a6cbb3)
+```bash
+sudo ubuntu-drivers list --gpgpu
+sudo apt install nvidia-driver-570-server-open
+```
+## 以conda为例，安装cuda和pytorch
+```bash
+conda install -c nvidia cuda=12.8 # 安装nvcc等必要东西 
+pip3 install --pre torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu128 # 安装适配torch 
+  
+```
+
+# 3060
 ## 安装 [link](https://developer.nvidia.com/cuda-11.2.0-download-archive?target_os=Linux&target_arch=x86_64&target_distro=WSLUbuntu&target_version=20&target_type=runfilelocal)；3060不支持Cuda 11.2 以下版本，但11.6也不行
 ```
 wget https://developer.download.nvidia.com/compute/cuda/11.2.0/local_installers/cuda_11.2.0_460.27.04_linux.run
