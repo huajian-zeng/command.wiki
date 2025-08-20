@@ -121,8 +121,17 @@ conda config --set auto_activate_base false
 # Cuda
 # 检查cuda有效性
 ```bash
-python -c "import torch; print('CUDA available:', torch.cuda.is_available()); print('Device count:', torch.cuda.device_count()); print('Current device:', torch.cuda.current_device()); 
-[print(f'Device {i}: {torch.cuda.get_device_name(i)}, Memory: {torch.cuda.get_device_properties(i).total_memory/1024**3:.2f} GB, Compute Capability: {torch.cuda.get_device_properties(i).major}.{torch.cuda.get_device_properties(i).minor}') for i in range(torch.cuda.device_count())]"
+python -c "import sys, torch; 
+print(f'Python: {sys.version.split()[0]}'); 
+print(f'PyTorch: {torch.__version__}'); 
+print(f'CUDA available: {torch.cuda.is_available()}'); 
+print(f'CUDA version: {torch.version.cuda}'); 
+print(f'Device count: {torch.cuda.device_count()}'); 
+if torch.cuda.is_available():
+    for i in range(torch.cuda.device_count()):
+        p = torch.cuda.get_device_properties(i)
+        print(f'Device {i}: {p.name}, Memory: {p.total_memory/1024**3:.2f} GB, Compute Capability: {p.major}.{p.minor}')"
+
 ```
 
 # 5060TI及5090 安装
