@@ -492,6 +492,7 @@ rm：是否删除 目录 "homework"? y
 - ssh 远程文件传本地(在本地上): `scp -P <Port> username@hostname:/path/to/remote/file /path/to/local/file`
 - ssh 远程文件夹传本地(在本地上): `scp -P <Port> -r username@hostname:/path/to/remote/file /path/to/local/file`
 - ssh 本地文件到远程(在本地上): `scp -P <Port> -r /path/to/local/file username@hostname:/path/to/remote/file`
+- ssh 本地文件到远程(macOS): `rsync -avz /path/to/local/file username@hostname:/path/to/remote/file`
 - use `-v` to debug 
 - ssh 端口转发: `ssh -N -f -L localhost:6006:localhost:8008 huajian.zeng@10.3.14.20` 第一个是本地的端口，第二个是server的端口，最后是server的ip
 - `ssh-copy-id <server name>` 将公钥复制到服务器上以避免输密码 
