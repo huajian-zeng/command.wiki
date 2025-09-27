@@ -1,3 +1,9 @@
+# 检查cpu状态（批处理能力）
+- `nproc` 核心数量
+- `lscpu` cpu详情
+- `cat /proc/loadavg` 查看平均负载。E.g. 4.78 5.17 4.57 2/3981 3012885 = 平均负载（前三列）正在运行进程数
+只要平均负载小于核心数量即可
+
 # Claude Code Workflow
 
 [Claude Code: Best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices)
