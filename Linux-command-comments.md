@@ -212,6 +212,7 @@ torch.tensor([1.0, 2.0]).cuda()
 - `ctrl + shift + w` 取消分窗
 # linux
 
+- `gsettings set org.gnome.desktop.interface gtk-enable-primary-paste false` 关闭鼠标中键粘贴
 - `ctrl + L` 打开地址栏
 
 ## 修改sudo不需要密码
@@ -575,3 +576,4 @@ locals() / globals() —— 查看局部/全局变量
 
 - 创建环境: `python -m venv <env_name>`
 - 激活环境: `source <env_name>/bin/activate`
+
