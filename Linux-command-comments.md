@@ -212,7 +212,7 @@ torch.tensor([1.0, 2.0]).cuda()
 - `ctrl + shift + w` 取消分窗
 # linux
 
-- `gsettings set org.gnome.desktop.interface gtk-enable-primary-paste false` 关闭鼠标中键粘贴
+- `xmodmap -e "pointer = 1 25 3 4 5 6 7 2"` 关闭鼠标中键粘贴
 - `ctrl + L` 打开地址栏
 
 ## 修改sudo不需要密码
