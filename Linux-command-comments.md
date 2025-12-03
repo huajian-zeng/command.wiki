@@ -577,3 +577,6 @@ locals() / globals() —— 查看局部/全局变量
 - 创建环境: `python -m venv <env_name>`
 - 激活环境: `source <env_name>/bin/activate`
 
+# newgrp
+
+- 获得admin权限后更新 `newgrp sudo`
