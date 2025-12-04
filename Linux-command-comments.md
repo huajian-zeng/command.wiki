@@ -1,3 +1,23 @@
+# 项目主页构建
+
+1. 在项目代码下
+```
+git checkout --orphan gh-pages
+git rm -rf .
+echo "Hello xxx Project Page" > index.html
+git add .
+git commit -m "Init project page"
+git push origin gh-pages
+```
+```
+点 Settings
+左侧点 Pages
+在 Build and deployment 中选择：
+Source: Deploy from a branch
+Branch: gh-pages
+Folder: /（root）
+```
+
 # 检查cpu状态（批处理能力）
 - `nproc` 核心数量
 - `lscpu` cpu详情
