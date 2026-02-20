@@ -600,3 +600,6 @@ locals() / globals() —— 查看局部/全局变量
 # newgrp
 
 - 获得admin权限后更新 `newgrp sudo`
+
+# xset
+- 远程连接（例如anydesk）关闭显示器 `xset dpms force off`
