@@ -274,6 +274,8 @@ $ echo "It's a test" > share_dir/test.txt // test
 
 - `df -h` 查看磁盘的剩余空间和每个根路径的分区大小
 - `du -sh` 返回当前目录的大小
+- `du -sh /home/huajianzeng/project/* | sort -h` 列出大目录
+- `find /home/huajianzeng/project -type f -size +500M` 查找占据大空间的文件
 
 # source
 
