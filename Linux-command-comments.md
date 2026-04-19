@@ -605,3 +605,18 @@ locals() / globals() —— 查看局部/全局变量
 
 # xset
 - 远程连接（例如anydesk）关闭显示器 `xset dpms force off`
+
+
+# AWS s3
+
+- `aws configure                      # 或设置 AWS_* 环境变量`
+- `mkdir -p ~/mnt/`
+- `mount-s3 mbzuai-chicago/huajianzeng ~/mnt/`
+## 卸载
+- `umount ~/mnt/my-bucket`
+
+- example
+`mount-s3 chicago-mbzuai ~/mnt \
+  --read-write \
+  --user-id 1013 --group-id 1013 \
+  --allow-other`
